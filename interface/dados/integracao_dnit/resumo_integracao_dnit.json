@@ -1,0 +1,34 @@
+{
+  "registros_pavimento": 642,
+  "registros_por_rodovia": {
+    "BR-101": 414,
+    "BR-235": 228
+  },
+  "datas_avaliacao": [
+    "2026-09-10",
+    "2026-09-18",
+    "2026-09-23"
+  ],
+  "registros_com_vmda": 640,
+  "percentual_com_vmda": 99.69,
+  "registros_obras_mensais_se": 31,
+  "contratos_distintos_se": 5,
+  "contratos_com_intervalo_explicito": 3,
+  "registros_pavimento_com_obra_sobreposta": 88,
+  "distribuicao_icm": {
+    "Bom": 498,
+    "Regular": 108,
+    "Ruim": 35,
+    "Péssimo": 1
+  },
+  "icm_unificado": "Excluído da análise; não foi carregado nem utilizado.",
+  "rodovias_nao_pavimentadas": "Excluídas; a base disponível não contém registros de Sergipe.",
+  "observacoes": [
+    "A base pavimento.xlsx foi lida sem cabeçalho; os nomes foram atribuídos conforme a estrutura de 24 colunas observada.",
+    "A associação VMDa é aproximada por rodovia, intervalo de km e sentido; VMDa SNV 2023 (referência 2022) versus avaliações de 2026.",
+    "Os relatórios mensais de obras podem repetir contratos; a contagem de contratos distintos elimina repetições mensais.",
+    "Só se associa obra a um km quando o objeto contém dois marcos quilométricos explícitos.",
+    "O ranking é uma regra exploratória do projeto, não um protocolo oficial do DNIT.",
+    "O clima e as imagens do experimento original v6 são preservados, mas não são atribuídos aos registros BR-101/BR-235 sem georreferenciamento compatível."
+  ]
+}

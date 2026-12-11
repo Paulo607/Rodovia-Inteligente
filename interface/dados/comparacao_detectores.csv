@@ -1,0 +1,6 @@
+tp,fp,fn,precisao,recall,f1,ap50,detector,tipo,n_imagens,falhas,imagens_no_teto_max_det,tempo_inferencia_medio_s
+19,215,22,0.0812,0.4634,0.1382,0.3512,roboflow:comrade96/roaddamage-2lmiq-instant-1,roboflow,10,0,0,2.1551
+18,6,23,0.75,0.439,0.5538,0.463,ultralytics:yolov8n,ultralytics,10,0,0,0.0429
+17,6,24,0.7391,0.4146,0.5312,0.382,ultralytics:yolov9t,ultralytics,10,0,0,0.0592
+18,4,23,0.8182,0.439,0.5714,0.4747,ultralytics:yolo11n,ultralytics,10,0,0,0.0332
+14,4,27,0.7778,0.3415,0.4746,0.4117,ultralytics:yolo26n,ultralytics,10,0,0,0.0333

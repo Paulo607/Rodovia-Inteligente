@@ -1,0 +1,100 @@
+etapa,ok,segundos,detalhe
+1_osm_overpass,True,55.46,318 segmentos retornados
+2_open_meteo,True,0.18,SE-050-01 (dias sem valor: 0)
+2_open_meteo,True,0.2,SE-050-02 (dias sem valor: 0)
+2_open_meteo,True,0.14,SE-050-03 (dias sem valor: 0)
+2_open_meteo,True,0.2,SE-050-04 (dias sem valor: 0)
+2_open_meteo,True,0.17,SE-050-05 (dias sem valor: 0)
+2_open_meteo,True,0.13,SE-050-06 (dias sem valor: 0)
+2_open_meteo,True,0.13,SE-050-07 (dias sem valor: 0)
+2_open_meteo,True,0.13,SE-050-08 (dias sem valor: 0)
+2_open_meteo,True,0.14,SE-050-09 (dias sem valor: 0)
+2_open_meteo,True,0.17,SE-050-10 (dias sem valor: 0)
+2_open_meteo,True,0.19,SE-100-01 (dias sem valor: 0)
+2_open_meteo,True,0.14,SE-100-02 (dias sem valor: 0)
+2_open_meteo,True,0.14,SE-100-03 (dias sem valor: 0)
+2_open_meteo,True,0.18,SE-100-04 (dias sem valor: 0)
+2_open_meteo,True,0.18,SE-100-05 (dias sem valor: 0)
+2_open_meteo,True,0.21,SE-100-06 (dias sem valor: 0)
+2_open_meteo,True,0.21,SE-100-07 (dias sem valor: 0)
+2_open_meteo,True,0.17,SE-100-08 (dias sem valor: 0)
+2_open_meteo,True,0.23,SE-100-09 (dias sem valor: 0)
+2_open_meteo,True,0.22,SE-100-10 (dias sem valor: 0)
+2b_open_meteo_historico,True,1.58,SE-050-01
+2b_open_meteo_historico,True,2.25,SE-050-02
+2b_open_meteo_historico,True,0.0,SE-050-03
+2b_open_meteo_historico,True,1.95,SE-050-04
+2b_open_meteo_historico,True,0.0,SE-050-05
+2b_open_meteo_historico,True,0.97,SE-050-06
+2b_open_meteo_historico,True,0.0,SE-050-07
+2b_open_meteo_historico,True,1.0,SE-050-08
+2b_open_meteo_historico,True,1.62,SE-050-09
+2b_open_meteo_historico,True,0.84,SE-050-10
+2b_open_meteo_historico,True,8.29,SE-100-01
+2b_open_meteo_historico,True,2.74,SE-100-02
+2b_open_meteo_historico,True,1.45,SE-100-03
+2b_open_meteo_historico,True,3.13,SE-100-04
+2b_open_meteo_historico,True,2.3,SE-100-05
+2b_open_meteo_historico,True,2.32,SE-100-06
+2b_open_meteo_historico,True,1.95,SE-100-07
+2b_open_meteo_historico,True,5.11,SE-100-08
+2b_open_meteo_historico,True,3.08,SE-100-09
+2b_open_meteo_historico,True,1.54,SE-100-10
+3_roboflow_inferencia,True,19.62,roboflow:comrade96/roaddamage-2lmiq-instant-1: Gemini_Generated_Image_3ajusc3ajusc3aju_png.rf.4db2ee4b89a0e4d54762e2d0934b3cd4.jpg
+3_roboflow_inferencia,True,0.4,roboflow:comrade96/roaddamage-2lmiq-instant-1: Gemini_Generated_Image_alc10oalc10oalc1_png.rf.f07d19778ce95118bdd13693ca30d979.jpg
+3_roboflow_inferencia,True,0.3,roboflow:comrade96/roaddamage-2lmiq-instant-1: Gemini_Generated_Image_brnzmebrnzmebrnz_png.rf.b61306c4105c1f1f690519d86e4736cd.jpg
+3_roboflow_inferencia,True,0.35,roboflow:comrade96/roaddamage-2lmiq-instant-1: Gemini_Generated_Image_jegpf0jegpf0jegp_png.rf.1ce61a9a63b9966fa6842e8e39e785d0.jpg
+3_roboflow_inferencia,True,0.15,roboflow:comrade96/roaddamage-2lmiq-instant-1: WhatsApp-Image-2025-11-01-at-18_29_28_jpeg.rf.011646611b24b13c5ff81ae3ce1cccdd.jpg
+3_roboflow_inferencia,True,0.15,roboflow:comrade96/roaddamage-2lmiq-instant-1: WhatsApp-Image-2025-11-01-at-18_29_29-1-_jpeg.rf.75959f9660f7136a43fd7f3e7bba83aa.jpg
+3_roboflow_inferencia,True,0.15,roboflow:comrade96/roaddamage-2lmiq-instant-1: WhatsApp-Image-2025-11-01-at-18_29_31-1-_jpeg.rf.fbe752f0931ffb3b1c8e48f186d22ae5.jpg
+3_roboflow_inferencia,True,0.15,roboflow:comrade96/roaddamage-2lmiq-instant-1: WhatsApp-Image-2025-11-01-at-18_29_34-1-_jpeg.rf.6986014b3b9bfabf7c14823a6baf24fb.jpg
+3_roboflow_inferencia,True,0.15,roboflow:comrade96/roaddamage-2lmiq-instant-1: WhatsApp-Image-2025-11-01-at-18_29_35_jpeg.rf.eefeac0074d16af42092e4f7633ba741.jpg
+3_roboflow_inferencia,True,0.13,roboflow:comrade96/roaddamage-2lmiq-instant-1: WhatsApp-Image-2025-11-01-at-18_29_36-1-_jpeg.rf.342b91f13e22f8402f74f35fd56bb654.jpg
+3_yolo_local_treino,True,289.72,yolov8n: 40 épocas; best.pt novo
+3_yolo_local_inferencia,True,0.19,ultralytics:yolov8n: Gemini_Generated_Image_3ajusc3ajusc3aju_png.rf.4db2ee4b89a0e4d54762e2d0934b3cd4.jpg
+3_yolo_local_inferencia,True,0.03,ultralytics:yolov8n: Gemini_Generated_Image_alc10oalc10oalc1_png.rf.f07d19778ce95118bdd13693ca30d979.jpg
+3_yolo_local_inferencia,True,0.03,ultralytics:yolov8n: Gemini_Generated_Image_brnzmebrnzmebrnz_png.rf.b61306c4105c1f1f690519d86e4736cd.jpg
+3_yolo_local_inferencia,True,0.03,ultralytics:yolov8n: Gemini_Generated_Image_jegpf0jegpf0jegp_png.rf.1ce61a9a63b9966fa6842e8e39e785d0.jpg
+3_yolo_local_inferencia,True,0.03,ultralytics:yolov8n: WhatsApp-Image-2025-11-01-at-18_29_28_jpeg.rf.011646611b24b13c5ff81ae3ce1cccdd.jpg
+3_yolo_local_inferencia,True,0.02,ultralytics:yolov8n: WhatsApp-Image-2025-11-01-at-18_29_29-1-_jpeg.rf.75959f9660f7136a43fd7f3e7bba83aa.jpg
+3_yolo_local_inferencia,True,0.02,ultralytics:yolov8n: WhatsApp-Image-2025-11-01-at-18_29_31-1-_jpeg.rf.fbe752f0931ffb3b1c8e48f186d22ae5.jpg
+3_yolo_local_inferencia,True,0.02,ultralytics:yolov8n: WhatsApp-Image-2025-11-01-at-18_29_34-1-_jpeg.rf.6986014b3b9bfabf7c14823a6baf24fb.jpg
+3_yolo_local_inferencia,True,0.03,ultralytics:yolov8n: WhatsApp-Image-2025-11-01-at-18_29_35_jpeg.rf.eefeac0074d16af42092e4f7633ba741.jpg
+3_yolo_local_inferencia,True,0.04,ultralytics:yolov8n: WhatsApp-Image-2025-11-01-at-18_29_36-1-_jpeg.rf.342b91f13e22f8402f74f35fd56bb654.jpg
+3_yolo_local_treino,True,403.42,yolov9t: 40 épocas; best.pt novo
+3_yolo_local_inferencia,True,0.31,ultralytics:yolov9t: Gemini_Generated_Image_3ajusc3ajusc3aju_png.rf.4db2ee4b89a0e4d54762e2d0934b3cd4.jpg
+3_yolo_local_inferencia,True,0.03,ultralytics:yolov9t: Gemini_Generated_Image_alc10oalc10oalc1_png.rf.f07d19778ce95118bdd13693ca30d979.jpg
+3_yolo_local_inferencia,True,0.04,ultralytics:yolov9t: Gemini_Generated_Image_brnzmebrnzmebrnz_png.rf.b61306c4105c1f1f690519d86e4736cd.jpg
+3_yolo_local_inferencia,True,0.04,ultralytics:yolov9t: Gemini_Generated_Image_jegpf0jegpf0jegp_png.rf.1ce61a9a63b9966fa6842e8e39e785d0.jpg
+3_yolo_local_inferencia,True,0.04,ultralytics:yolov9t: WhatsApp-Image-2025-11-01-at-18_29_28_jpeg.rf.011646611b24b13c5ff81ae3ce1cccdd.jpg
+3_yolo_local_inferencia,True,0.02,ultralytics:yolov9t: WhatsApp-Image-2025-11-01-at-18_29_29-1-_jpeg.rf.75959f9660f7136a43fd7f3e7bba83aa.jpg
+3_yolo_local_inferencia,True,0.02,ultralytics:yolov9t: WhatsApp-Image-2025-11-01-at-18_29_31-1-_jpeg.rf.fbe752f0931ffb3b1c8e48f186d22ae5.jpg
+3_yolo_local_inferencia,True,0.03,ultralytics:yolov9t: WhatsApp-Image-2025-11-01-at-18_29_34-1-_jpeg.rf.6986014b3b9bfabf7c14823a6baf24fb.jpg
+3_yolo_local_inferencia,True,0.03,ultralytics:yolov9t: WhatsApp-Image-2025-11-01-at-18_29_35_jpeg.rf.eefeac0074d16af42092e4f7633ba741.jpg
+3_yolo_local_inferencia,True,0.04,ultralytics:yolov9t: WhatsApp-Image-2025-11-01-at-18_29_36-1-_jpeg.rf.342b91f13e22f8402f74f35fd56bb654.jpg
+3_yolo_local_treino,True,312.29,yolo11n: 40 épocas; best.pt novo
+3_yolo_local_inferencia,True,0.14,ultralytics:yolo11n: Gemini_Generated_Image_3ajusc3ajusc3aju_png.rf.4db2ee4b89a0e4d54762e2d0934b3cd4.jpg
+3_yolo_local_inferencia,True,0.02,ultralytics:yolo11n: Gemini_Generated_Image_alc10oalc10oalc1_png.rf.f07d19778ce95118bdd13693ca30d979.jpg
+3_yolo_local_inferencia,True,0.02,ultralytics:yolo11n: Gemini_Generated_Image_brnzmebrnzmebrnz_png.rf.b61306c4105c1f1f690519d86e4736cd.jpg
+3_yolo_local_inferencia,True,0.02,ultralytics:yolo11n: Gemini_Generated_Image_jegpf0jegpf0jegp_png.rf.1ce61a9a63b9966fa6842e8e39e785d0.jpg
+3_yolo_local_inferencia,True,0.02,ultralytics:yolo11n: WhatsApp-Image-2025-11-01-at-18_29_28_jpeg.rf.011646611b24b13c5ff81ae3ce1cccdd.jpg
+3_yolo_local_inferencia,True,0.01,ultralytics:yolo11n: WhatsApp-Image-2025-11-01-at-18_29_29-1-_jpeg.rf.75959f9660f7136a43fd7f3e7bba83aa.jpg
+3_yolo_local_inferencia,True,0.02,ultralytics:yolo11n: WhatsApp-Image-2025-11-01-at-18_29_31-1-_jpeg.rf.fbe752f0931ffb3b1c8e48f186d22ae5.jpg
+3_yolo_local_inferencia,True,0.02,ultralytics:yolo11n: WhatsApp-Image-2025-11-01-at-18_29_34-1-_jpeg.rf.6986014b3b9bfabf7c14823a6baf24fb.jpg
+3_yolo_local_inferencia,True,0.02,ultralytics:yolo11n: WhatsApp-Image-2025-11-01-at-18_29_35_jpeg.rf.eefeac0074d16af42092e4f7633ba741.jpg
+3_yolo_local_inferencia,True,0.02,ultralytics:yolo11n: WhatsApp-Image-2025-11-01-at-18_29_36-1-_jpeg.rf.342b91f13e22f8402f74f35fd56bb654.jpg
+3_yolo_local_treino,True,345.15,yolo26n: 40 épocas; best.pt novo
+3_yolo_local_inferencia,True,0.16,ultralytics:yolo26n: Gemini_Generated_Image_3ajusc3ajusc3aju_png.rf.4db2ee4b89a0e4d54762e2d0934b3cd4.jpg
+3_yolo_local_inferencia,True,0.02,ultralytics:yolo26n: Gemini_Generated_Image_alc10oalc10oalc1_png.rf.f07d19778ce95118bdd13693ca30d979.jpg
+3_yolo_local_inferencia,True,0.02,ultralytics:yolo26n: Gemini_Generated_Image_brnzmebrnzmebrnz_png.rf.b61306c4105c1f1f690519d86e4736cd.jpg
+3_yolo_local_inferencia,True,0.02,ultralytics:yolo26n: Gemini_Generated_Image_jegpf0jegpf0jegp_png.rf.1ce61a9a63b9966fa6842e8e39e785d0.jpg
+3_yolo_local_inferencia,True,0.02,ultralytics:yolo26n: WhatsApp-Image-2025-11-01-at-18_29_28_jpeg.rf.011646611b24b13c5ff81ae3ce1cccdd.jpg
+3_yolo_local_inferencia,True,0.02,ultralytics:yolo26n: WhatsApp-Image-2025-11-01-at-18_29_29-1-_jpeg.rf.75959f9660f7136a43fd7f3e7bba83aa.jpg
+3_yolo_local_inferencia,True,0.02,ultralytics:yolo26n: WhatsApp-Image-2025-11-01-at-18_29_31-1-_jpeg.rf.fbe752f0931ffb3b1c8e48f186d22ae5.jpg
+3_yolo_local_inferencia,True,0.02,ultralytics:yolo26n: WhatsApp-Image-2025-11-01-at-18_29_34-1-_jpeg.rf.6986014b3b9bfabf7c14823a6baf24fb.jpg
+3_yolo_local_inferencia,True,0.02,ultralytics:yolo26n: WhatsApp-Image-2025-11-01-at-18_29_35_jpeg.rf.eefeac0074d16af42092e4f7633ba741.jpg
+3_yolo_local_inferencia,True,0.02,ultralytics:yolo26n: WhatsApp-Image-2025-11-01-at-18_29_36-1-_jpeg.rf.342b91f13e22f8402f74f35fd56bb654.jpg
+5b_vies_explicabilidade,True,1.16,2 achados
+6_gemini,True,27.49,SE-100-07 (modelo gemini-flash-latest)
+6_gemini,True,33.86,SE-100-10 (modelo gemini-flash-latest)
+6_gemini,True,26.5,SE-050-06 (modelo gemini-3-flash-preview)

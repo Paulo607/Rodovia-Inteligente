@@ -1,0 +1,643 @@
+﻿ordem_prioridade_exploratoria,id_registro,uf,contrato,ano,mes,Panela,Remendo,Trincamento,Rocada,Drenagem,Sinalizacao_Vertical,Sinalizacao_Horizontal,rodovia,km,sentido,campo_auxiliar_1,campo_auxiliar_2,campo_auxiliar_3,tipo_superficie,data_avaliacao,IP,IC,ICM,classe_ICM,VMDa,km_snv_inicio,km_snv_fim,trecho_snv,contratos_com_intervalo_sobreposto,possui_obra_com_intervalo_sobreposto,ordem_classe
+1,19106,SE,"""21 00377/2025""",2026,9,Pessimo,Pessimo,Regular,Ruim,Bom,Bom,Pessimo,BR-101,115.0,C,115,116,2,Pavimentada,2026-09-23,85.0,40.0,71.5,Péssimo,7124.0,114.5,118.4,101BSE1270,,False,0
+2,19106,SE,"""21 00377/2025""",2026,9,Pessimo,Pessimo,Regular,Bom,Bom,Bom,Ruim,BR-101,111.0,C,111,112,2,Pavimentada,2026-09-23,85.0,12.5,63.25,Ruim,11685.0,108.3,114.5,101BSE1260,,False,1
+3,19106,SE,"""21 00377/2025""",2026,9,Pessimo,Pessimo,Regular,Bom,Bom,Bom,Ruim,BR-101,87.0,C,87,88,2,Pavimentada,2026-09-10,85.0,12.5,63.25,Ruim,10973.0,85.7,89.4,101BSE1200,,False,1
+4,19106,SE,"""21 00377/2025""",2026,9,Ruim,Pessimo,Regular,Ruim,Regular,Bom,Ruim,BR-101,84.0,C,84,85,2,Pavimentada,2026-09-10,60.0,32.5,51.75,Ruim,10123.0,81.5,85.7,101BSE1190,,False,1
+5,19106,SE,"""21 00377/2025""",2026,9,Ruim,Pessimo,Regular,Ruim,Regular,Bom,Pessimo,BR-101,74.0,C,74,75,2,Pavimentada,2026-09-10,60.0,45.0,55.5,Ruim,8590.0,69.5,77.6,101BSE1150,21 00409/2021; 21 00820/2025,True,1
+6,19106,SE,"""21 00377/2025""",2026,9,Pessimo,Pessimo,Regular,Bom,Bom,Bom,Ruim,BR-101,117.0,D,118,117,2,Pavimentada,2026-09-23,85.0,12.5,63.25,Ruim,7400.0,114.5,118.4,101BSE1270,,False,1
+7,19106,SE,"""21 00377/2025""",2026,9,Pessimo,Pessimo,Regular,Bom,Regular,Bom,Regular,BR-101,121.0,D,122,121,2,Pavimentada,2026-09-23,85.0,11.25,62.875,Ruim,7400.0,118.4,123.7,101BSE1280,,False,1
+8,19106,SE,"""21 00377/2025""",2026,9,Pessimo,Pessimo,Bom,Bom,Bom,Bom,Ruim,BR-101,119.0,D,120,119,2,Pavimentada,2026-09-23,80.0,12.5,59.75,Ruim,7400.0,118.4,123.7,101BSE1280,,False,1
+9,19106,SE,"""21 00377/2025""",2026,9,Pessimo,Pessimo,Bom,Bom,Regular,Bom,Regular,BR-101,122.0,D,123,122,2,Pavimentada,2026-09-23,80.0,11.25,59.375,Ruim,7400.0,118.4,123.7,101BSE1280,,False,1
+10,19106,SE,"""21 00377/2025""",2026,9,Pessimo,Ruim,Regular,Bom,Bom,Bom,Ruim,BR-101,118.0,D,119,118,2,Pavimentada,2026-09-23,70.0,12.5,52.75,Ruim,7400.0,114.5,118.4,101BSE1270,,False,1
+11,19106,SE,"""21 00377/2025""",2026,9,Pessimo,Ruim,Regular,Bom,Bom,Bom,Ruim,BR-101,123.0,D,124,123,2,Pavimentada,2026-09-23,70.0,12.5,52.75,Ruim,7400.0,118.4,123.7,101BSE1280,,False,1
+12,19101,SE,"""21 00377/2025""",2026,9,Pessimo,Ruim,Regular,Ruim,Ruim,Bom,Ruim,BR-101,57.0,D,58,57,1,Pavimentada,2026-09-10,70.0,37.5,60.25,Ruim,6147.0,54.8,59.0,101BSE1090,21 00409/2021; 21 00820/2025,True,1
+13,19101,SE,"""21 00377/2025""",2026,9,Pessimo,Ruim,Regular,Ruim,Bom,Regular,Pessimo,BR-101,54.0,C,54,55,1,Pavimentada,2026-09-10,70.0,46.25,62.875,Ruim,5536.0,49.0,54.8,101BSE1080,21 00409/2021; 21 00820/2025,True,1
+14,19106,SE,"""21 00377/2025""",2026,9,Pessimo,Ruim,Bom,Ruim,Bom,Bom,Ruim,BR-101,126.0,D,127,126,2,Pavimentada,2026-09-23,65.0,27.5,53.75,Ruim,5391.0,123.7,141.3,101BSE1290,,False,1
+15,19106,SE,"""21 00377/2025""",2026,9,Pessimo,Pessimo,Regular,Bom,Bom,Bom,Regular,BR-101,144.0,D,145,144,2,Pavimentada,2026-09-23,85.0,6.25,61.375,Ruim,5390.0,141.3,146.5,101BSE1300,,False,1
+16,19106,SE,"""21 00377/2025""",2026,9,Pessimo,Pessimo,Regular,Ruim,Bom,Bom,Regular,BR-101,127.0,C,127,128,2,Pavimentada,2026-09-23,85.0,21.25,65.875,Ruim,5085.0,123.7,141.3,101BSE1290,,False,1
+17,19106,SE,"""21 00377/2025""",2026,9,Pessimo,Pessimo,Regular,Bom,Bom,Bom,Ruim,BR-101,124.0,C,124,125,2,Pavimentada,2026-09-23,85.0,12.5,63.25,Ruim,5085.0,123.7,141.3,101BSE1290,,False,1
+18,19106,SE,"""21 00377/2025""",2026,9,Pessimo,Pessimo,Regular,Bom,Bom,Bom,Ruim,BR-101,130.0,C,130,131,2,Pavimentada,2026-09-23,85.0,12.5,63.25,Ruim,5085.0,123.7,141.3,101BSE1290,,False,1
+19,19106,SE,"""21 00377/2025""",2026,9,Ruim,Pessimo,Regular,Ruim,Bom,Bom,Ruim,BR-101,125.0,C,125,126,2,Pavimentada,2026-09-23,60.0,27.5,50.25,Ruim,5085.0,123.7,141.3,101BSE1290,,False,1
+20,19106,SE,"""21 00377/2025""",2026,9,Ruim,Pessimo,Regular,Ruim,Bom,Bom,Ruim,BR-101,126.0,C,126,127,2,Pavimentada,2026-09-23,60.0,27.5,50.25,Ruim,5085.0,123.7,141.3,101BSE1290,,False,1
+21,19106,SE,"""21 00377/2025""",2026,9,Pessimo,Pessimo,Regular,Bom,Bom,Regular,Regular,BR-101,143.0,C,143,144,2,Pavimentada,2026-09-23,85.0,12.5,63.25,Ruim,5084.0,141.3,146.5,101BSE1300,,False,1
+22,19100,SE,"""21 00377/2025""",2026,9,Pessimo,Pessimo,Bom,Bom,Regular,Bom,Ruim,BR-101,41.0,D,42,41,2,Pavimentada,2026-09-10,80.0,17.5,61.25,Ruim,3392.0,34.3,43.0,101BSE1040,,False,1
+23,19100,SE,"""21 00377/2025""",2026,9,Pessimo,Ruim,Bom,Bom,Bom,Bom,Pessimo,BR-101,33.0,D,34,33,2,Pavimentada,2026-09-10,65.0,25.0,53.0,Ruim,2758.0,24.1,34.3,101BSE1030,,False,1
+24,19100,SE,"""21 00377/2025""",2026,9,Pessimo,Pessimo,Regular,Bom,Bom,Bom,Pessimo,BR-101,23.0,D,24,23,2,Pavimentada,2026-09-10,85.0,25.0,67.0,Ruim,2432.0,18.4,23.1,101BSE0980,,False,1
+25,19100,SE,"""21 00377/2025""",2026,9,Pessimo,Pessimo,Regular,Bom,Bom,Bom,Ruim,BR-101,12.0,D,13,12,2,Pavimentada,2026-09-10,85.0,12.5,63.25,Ruim,2389.0,8.6,13.2,101BSE0970,,False,1
+26,19100,SE,"""21 00377/2025""",2026,9,Pessimo,Ruim,Regular,Ruim,Bom,Bom,Ruim,BR-101,14.0,D,15,14,2,Pavimentada,2026-09-10,70.0,27.5,57.25,Ruim,2389.0,13.2,18.4,101BSE0975,,False,1
+27,19100,SE,"""21 00377/2025""",2026,9,Pessimo,Ruim,Regular,Bom,Bom,Bom,Regular,BR-101,9.0,D,10,9,2,Pavimentada,2026-09-10,70.0,6.25,50.875,Ruim,2389.0,8.6,13.2,101BSE0970,,False,1
+28,19107,SE,"""21 00377/2025""",2026,9,Pessimo,Pessimo,Bom,Bom,Regular,Bom,Regular,BR-101,194.0,C,194,195,1,Pavimentada,2026-09-23,80.0,11.25,59.375,Ruim,2358.0,183.2,199.7,101BSE1370,21 00087/2026,True,1
+29,19107,SE,"""21 00377/2025""",2026,9,Ruim,Pessimo,Regular,Ruim,Ruim,Bom,Ruim,BR-101,184.0,C,184,185,1,Pavimentada,2026-09-23,60.0,37.5,53.25,Ruim,2358.0,183.2,199.7,101BSE1370,,False,1
+30,19107,SE,"""21 00377/2025""",2026,9,Pessimo,Regular,Regular,Ruim,Regular,Bom,Regular,BR-101,196.0,C,196,197,1,Pavimentada,2026-09-23,62.5,26.25,51.625,Ruim,2358.0,183.2,199.7,101BSE1370,21 00087/2026,True,1
+31,19107,SE,"""21 00377/2025""",2026,9,Ruim,Pessimo,Regular,Ruim,Ruim,Bom,Regular,BR-101,190.0,C,190,191,1,Pavimentada,2026-09-23,60.0,31.25,51.375,Ruim,2358.0,183.2,199.7,101BSE1370,21 00087/2026,True,1
+32,19107,SE,"""21 00377/2025""",2026,9,Pessimo,Pessimo,Bom,Ruim,Bom,Bom,Regular,BR-101,167.0,C,167,168,1,Pavimentada,2026-09-23,80.0,21.25,62.375,Ruim,2317.0,153.9,174.5,101BSE1330,,False,1
+33,19107,SE,"""21 00377/2025""",2026,9,Pessimo,Ruim,Bom,Ruim,Bom,Bom,Regular,BR-101,172.0,C,172,173,1,Pavimentada,2026-09-23,65.0,21.25,51.875,Ruim,2317.0,153.9,174.5,101BSE1330,,False,1
+34,19107,SE,"""21 00377/2025""",2026,9,Pessimo,Ruim,Regular,Bom,Regular,Bom,Ruim,BR-101,163.0,D,164,163,1,Pavimentada,2026-09-23,70.0,17.5,54.25,Ruim,2261.0,153.9,174.5,101BSE1330,,False,1
+35,19107,SE,"""21 00377/2025""",2026,9,Pessimo,Pessimo,Regular,Ruim,Ruim,Bom,Regular,BR-101,193.0,D,194,193,1,Pavimentada,2026-09-23,85.0,31.25,68.875,Ruim,2106.0,183.2,199.7,101BSE1370,21 00087/2026,True,1
+36,19107,SE,"""21 00377/2025""",2026,9,Pessimo,Ruim,Regular,Ruim,Ruim,Bom,Regular,BR-101,190.0,D,191,190,1,Pavimentada,2026-09-23,70.0,31.25,58.375,Ruim,2106.0,183.2,199.7,101BSE1370,21 00087/2026,True,1
+37,19106,SE,"""21 00377/2025""",2026,9,Ruim,Pessimo,Regular,Bom,Bom,Bom,Ruim,BR-101,90.0,C,90,91,2,Pavimentada,2026-09-10,60.0,12.5,45.75,Regular,14236.0,89.4,91.5,101BSE1210,,False,2
+38,19106,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Bom,Ruim,Regular,Bom,Ruim,BR-101,78.0,C,78,79,2,Pavimentada,2026-09-10,42.5,32.5,39.5,Regular,11787.0,77.6,81.5,101BSE1170,,False,2
+39,19106,SE,"""21 00377/2025""",2026,9,Ruim,Regular,Regular,Bom,Ruim,Bom,Ruim,BR-101,80.0,C,80,81,2,Pavimentada,2026-09-10,37.5,22.5,33.0,Regular,11787.0,77.6,81.5,101BSE1170,,False,2
+40,19106,SE,"""21 00377/2025""",2026,9,Ruim,Pessimo,Regular,Bom,Bom,Bom,Regular,BR-101,107.0,C,107,108,2,Pavimentada,2026-09-23,60.0,6.25,43.875,Regular,11686.0,103.2,108.3,101BSE1250,,False,2
+41,19106,SE,"""21 00377/2025""",2026,9,Ruim,Ruim,Regular,Ruim,Bom,Bom,Regular,BR-101,104.0,C,104,105,2,Pavimentada,2026-09-23,45.0,21.25,37.875,Regular,11686.0,103.2,108.3,101BSE1250,,False,2
+42,19106,SE,"""21 00377/2025""",2026,9,Ruim,Pessimo,Regular,Ruim,Regular,Bom,Bom,BR-101,110.0,C,110,111,2,Pavimentada,2026-09-23,60.0,20.0,48.0,Regular,11685.0,108.3,114.5,101BSE1260,,False,2
+43,19106,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Regular,Bom,Regular,Bom,Regular,BR-101,113.0,C,113,114,2,Pavimentada,2026-09-23,47.5,11.25,36.625,Regular,11685.0,108.3,114.5,101BSE1260,,False,2
+44,19106,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Regular,Bom,Bom,Bom,Regular,BR-101,112.0,C,112,113,2,Pavimentada,2026-09-23,47.5,6.25,35.125,Regular,11685.0,108.3,114.5,101BSE1260,,False,2
+45,19106,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Regular,Ruim,Regular,Bom,Ruim,BR-101,78.0,D,79,78,2,Pavimentada,2026-09-10,47.5,32.5,43.0,Regular,11486.0,77.6,81.5,101BSE1170,,False,2
+46,19106,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Regular,Bom,Regular,Bom,Ruim,BR-101,81.0,D,82,81,2,Pavimentada,2026-09-10,47.5,17.5,38.5,Regular,11486.0,77.6,81.5,101BSE1170,,False,2
+47,19106,SE,"""21 00377/2025""",2026,9,Ruim,Ruim,Regular,Bom,Regular,Bom,Regular,BR-101,79.0,D,80,79,2,Pavimentada,2026-09-10,45.0,11.25,34.875,Regular,11486.0,77.6,81.5,101BSE1170,,False,2
+48,19106,SE,"""21 00377/2025""",2026,9,Ruim,Pessimo,Bom,Ruim,Bom,Bom,Regular,BR-101,104.0,D,105,104,2,Pavimentada,2026-09-23,55.0,21.25,44.875,Regular,11459.0,103.2,108.3,101BSE1250,,False,2
+49,19106,SE,"""21 00377/2025""",2026,9,Pessimo,Bom,Bom,Ruim,Bom,Bom,Ruim,BR-101,106.0,D,107,106,2,Pavimentada,2026-09-23,50.0,27.5,43.25,Regular,11459.0,103.2,108.3,101BSE1250,,False,2
+50,19106,SE,"""21 00377/2025""",2026,9,Pessimo,Regular,Regular,Bom,Bom,Bom,Regular,BR-101,112.0,D,113,112,2,Pavimentada,2026-09-23,62.5,6.25,45.625,Regular,11458.0,108.3,114.5,101BSE1260,,False,2
+51,19106,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Bom,Bom,Regular,Bom,Ruim,BR-101,83.0,D,84,83,2,Pavimentada,2026-09-10,42.5,17.5,35.0,Regular,10148.0,81.5,85.7,101BSE1190,,False,2
+52,19106,SE,"""21 00377/2025""",2026,9,Ruim,Pessimo,Regular,Bom,Regular,Bom,Ruim,BR-101,103.0,C,103,104,2,Pavimentada,2026-09-23,60.0,17.5,47.25,Regular,10123.0,91.5,103.2,101BSE1230,,False,2
+53,19106,SE,"""21 00377/2025""",2026,9,Ruim,Pessimo,Regular,Bom,Ruim,Bom,Regular,BR-101,102.0,C,102,103,2,Pavimentada,2026-09-23,60.0,16.25,46.875,Regular,10123.0,91.5,103.2,101BSE1230,,False,2
+54,19106,SE,"""21 00377/2025""",2026,9,Ruim,Pessimo,Regular,Bom,Bom,Bom,Ruim,BR-101,97.0,C,97,98,2,Pavimentada,2026-09-23,60.0,12.5,45.75,Regular,10123.0,91.5,103.2,101BSE1230,,False,2
+55,19106,SE,"""21 00377/2025""",2026,9,Ruim,Pessimo,Regular,Bom,Bom,Bom,Ruim,BR-101,100.0,C,100,101,2,Pavimentada,2026-09-23,60.0,12.5,45.75,Regular,10123.0,91.5,103.2,101BSE1230,,False,2
+56,19106,SE,"""21 00377/2025""",2026,9,Ruim,Pessimo,Bom,Bom,Ruim,Bom,Ruim,BR-101,95.0,C,95,96,2,Pavimentada,2026-09-23,55.0,22.5,45.25,Regular,10123.0,91.5,103.2,101BSE1230,,False,2
+57,19106,SE,"""21 00377/2025""",2026,9,Ruim,Pessimo,Regular,Bom,Bom,Bom,Regular,BR-101,101.0,C,101,102,2,Pavimentada,2026-09-23,60.0,6.25,43.875,Regular,10123.0,91.5,103.2,101BSE1230,,False,2
+58,19106,SE,"""21 00377/2025""",2026,9,Ruim,Pessimo,Bom,Bom,Bom,Bom,Ruim,BR-101,99.0,C,99,100,2,Pavimentada,2026-09-23,55.0,12.5,42.25,Regular,10123.0,91.5,103.2,101BSE1230,,False,2
+59,19106,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Bom,Ruim,Regular,Regular,Regular,BR-101,82.0,C,82,83,2,Pavimentada,2026-09-10,42.5,32.5,39.5,Regular,10123.0,81.5,85.7,101BSE1190,,False,2
+60,19106,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Bom,Bom,Regular,Bom,Ruim,BR-101,83.0,C,83,84,2,Pavimentada,2026-09-10,42.5,17.5,35.0,Regular,10123.0,81.5,85.7,101BSE1190,,False,2
+61,19106,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Regular,Bom,Bom,Bom,Pessimo,BR-101,72.0,C,72,73,2,Pavimentada,2026-09-10,47.5,25.0,40.75,Regular,8590.0,69.5,77.6,101BSE1150,21 00409/2021; 21 00820/2025,True,2
+62,19106,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Regular,Bom,Regular,Bom,Regular,BR-101,73.0,C,73,74,2,Pavimentada,2026-09-10,47.5,11.25,36.625,Regular,8590.0,69.5,77.6,101BSE1150,21 00409/2021; 21 00820/2025,True,2
+63,19592,SE,"""21 00377/2025""",2026,9,Bom,Pessimo,Regular,Bom,Regular,Bom,Pessimo,BR-101,70.0,C,70,71,1,Pavimentada,2026-09-10,35.0,30.0,33.5,Regular,8590.0,69.5,77.6,101BSE1150,21 00409/2021; 21 00820/2025,True,2
+64,19106,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Regular,Bom,Regular,Bom,Pessimo,BR-101,76.0,C,76,77,2,Pavimentada,2026-09-10,32.5,30.0,31.75,Regular,8590.0,69.5,77.6,101BSE1150,21 00409/2021; 21 00820/2025,True,2
+65,19592,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Regular,Ruim,Bom,Bom,Ruim,BR-101,69.0,C,69,70,1,Pavimentada,2026-09-10,32.5,27.5,31.0,Regular,7854.0,68.4,69.5,101BSE1140,21 00409/2021; 21 00820/2025,True,2
+66,19106,SE,"""21 00377/2025""",2026,9,Pessimo,Regular,Regular,Bom,Bom,Bom,Ruim,BR-101,116.0,D,117,116,2,Pavimentada,2026-09-23,62.5,12.5,47.5,Regular,7400.0,114.5,118.4,101BSE1270,,False,2
+67,19106,SE,"""21 00377/2025""",2026,9,Ruim,Bom,Regular,Ruim,Bom,Bom,Pessimo,BR-101,115.0,D,116,115,2,Pavimentada,2026-09-23,30.0,40.0,33.0,Regular,7400.0,114.5,118.4,101BSE1270,,False,2
+68,19102,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Regular,Bom,Regular,Bom,Ruim,BR-101,65.0,C,65,66,2,Pavimentada,2026-09-10,47.5,17.5,38.5,Regular,7337.0,63.3,68.4,101BSE1130,21 00409/2021; 21 00820/2025,True,2
+69,19106,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Regular,Bom,Bom,Bom,Ruim,BR-101,117.0,C,117,118,2,Pavimentada,2026-09-23,47.5,12.5,37.0,Regular,7124.0,114.5,118.4,101BSE1270,,False,2
+70,19106,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Regular,Bom,Bom,Bom,Ruim,BR-101,118.0,C,118,119,2,Pavimentada,2026-09-23,47.5,12.5,37.0,Regular,7124.0,114.5,118.4,101BSE1270,,False,2
+71,19106,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Regular,Bom,Ruim,Bom,Ruim,BR-101,120.0,C,120,121,2,Pavimentada,2026-09-23,47.5,22.5,40.0,Regular,7123.0,118.4,123.7,101BSE1280,,False,2
+72,19106,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Regular,Bom,Bom,Bom,Ruim,BR-101,123.0,C,123,124,2,Pavimentada,2026-09-23,47.5,12.5,37.0,Regular,7123.0,118.4,123.7,101BSE1280,,False,2
+73,19106,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Regular,Bom,Regular,Bom,Regular,BR-101,121.0,C,121,122,2,Pavimentada,2026-09-23,47.5,11.25,36.625,Regular,7123.0,118.4,123.7,101BSE1280,,False,2
+74,19106,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Regular,Bom,Regular,Bom,Regular,BR-101,122.0,C,122,123,2,Pavimentada,2026-09-23,47.5,11.25,36.625,Regular,7123.0,118.4,123.7,101BSE1280,,False,2
+75,19106,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Bom,Bom,Bom,Bom,Ruim,BR-101,119.0,C,119,120,2,Pavimentada,2026-09-23,42.5,12.5,33.5,Regular,7123.0,118.4,123.7,101BSE1280,,False,2
+76,19101,SE,"""21 00377/2025""",2026,9,Pessimo,Bom,Regular,Ruim,Bom,Bom,Bom,BR-101,56.0,C,56,57,1,Pavimentada,2026-09-10,55.0,15.0,43.0,Regular,6425.0,54.8,59.0,101BSE1090,21 00409/2021; 21 00820/2025,True,2
+77,19101,SE,"""21 00377/2025""",2026,9,Pessimo,Bom,Regular,Ruim,Ruim,Bom,Ruim,BR-101,55.0,D,56,55,1,Pavimentada,2026-09-10,55.0,37.5,49.75,Regular,6147.0,54.8,59.0,101BSE1090,21 00409/2021; 21 00820/2025,True,2
+78,19101,SE,"""21 00377/2025""",2026,9,Pessimo,Regular,Regular,Ruim,Regular,Bom,Bom,BR-101,56.0,D,57,56,1,Pavimentada,2026-09-10,62.5,20.0,49.75,Regular,6147.0,54.8,59.0,101BSE1090,21 00409/2021; 21 00820/2025,True,2
+79,19101,SE,"""21 00377/2025""",2026,9,Ruim,Regular,Regular,Ruim,Bom,Bom,Bom,BR-101,58.0,D,59,58,1,Pavimentada,2026-09-10,37.5,15.0,30.75,Regular,6147.0,54.8,59.0,101BSE1090,21 00409/2021; 21 00820/2025,True,2
+80,19101,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Regular,Ruim,Bom,Bom,Pessimo,BR-101,51.0,C,51,52,1,Pavimentada,2026-09-10,32.5,40.0,34.75,Regular,5536.0,49.0,54.8,101BSE1080,,False,2
+81,19106,SE,"""21 00377/2025""",2026,9,Pessimo,Bom,Regular,Bom,Bom,Bom,Ruim,BR-101,141.0,D,142,141,2,Pavimentada,2026-09-23,55.0,12.5,42.25,Regular,5391.0,123.7,141.3,101BSE1290,,False,2
+82,19106,SE,"""21 00377/2025""",2026,9,Pessimo,Bom,Regular,Bom,Bom,Bom,Regular,BR-101,128.0,D,129,128,2,Pavimentada,2026-09-23,55.0,6.25,40.375,Regular,5391.0,123.7,141.3,101BSE1290,,False,2
+83,19106,SE,"""21 00377/2025""",2026,9,Ruim,Ruim,Bom,Ruim,Bom,Bom,Ruim,BR-101,125.0,D,126,125,2,Pavimentada,2026-09-23,40.0,27.5,36.25,Regular,5391.0,123.7,141.3,101BSE1290,,False,2
+84,19106,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Regular,Ruim,Bom,Bom,Ruim,BR-101,131.0,D,132,131,2,Pavimentada,2026-09-23,32.5,27.5,31.0,Regular,5391.0,123.7,141.3,101BSE1290,,False,2
+85,19106,SE,"""21 00377/2025""",2026,9,Pessimo,Bom,Regular,Bom,Bom,Regular,Regular,BR-101,143.0,D,144,143,2,Pavimentada,2026-09-23,55.0,12.5,42.25,Regular,5390.0,141.3,146.5,101BSE1300,,False,2
+86,19101,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Bom,Ruim,Bom,Bom,Pessimo,BR-101,51.0,D,52,51,1,Pavimentada,2026-09-10,42.5,40.0,41.75,Regular,5253.0,49.0,54.8,101BSE1080,,False,2
+87,19101,SE,"""21 00377/2025""",2026,9,Ruim,Bom,Regular,Ruim,Bom,Regular,Pessimo,BR-101,54.0,D,55,54,1,Pavimentada,2026-09-10,30.0,46.25,34.875,Regular,5253.0,49.0,54.8,101BSE1080,21 00409/2021; 21 00820/2025,True,2
+88,19101,SE,"""21 00377/2025""",2026,9,Ruim,Regular,Bom,Ruim,Bom,Regular,Ruim,BR-101,52.0,D,53,52,1,Pavimentada,2026-09-10,32.5,33.75,32.875,Regular,5253.0,49.0,54.8,101BSE1080,21 00409/2021; 21 00820/2025,True,2
+89,19100,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Bom,Bom,Regular,Bom,Ruim,BR-101,49.0,D,50,49,2,Pavimentada,2026-09-10,42.5,17.5,35.0,Regular,5087.0,47.8,49.0,101BSE1070,,False,2
+90,19106,SE,"""21 00377/2025""",2026,9,Ruim,Pessimo,Regular,Bom,Bom,Regular,Regular,BR-101,129.0,C,129,130,2,Pavimentada,2026-09-23,60.0,12.5,45.75,Regular,5085.0,123.7,141.3,101BSE1290,,False,2
+91,19106,SE,"""21 00377/2025""",2026,9,Ruim,Pessimo,Regular,Bom,Bom,Bom,Ruim,BR-101,132.0,C,132,133,2,Pavimentada,2026-09-23,60.0,12.5,45.75,Regular,5085.0,123.7,141.3,101BSE1290,,False,2
+92,19106,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Regular,Ruim,Bom,Bom,Ruim,BR-101,131.0,C,131,132,2,Pavimentada,2026-09-23,47.5,27.5,41.5,Regular,5085.0,123.7,141.3,101BSE1290,,False,2
+93,19106,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Regular,Bom,Bom,Bom,Regular,BR-101,128.0,C,128,129,2,Pavimentada,2026-09-23,47.5,6.25,35.125,Regular,5085.0,123.7,141.3,101BSE1290,,False,2
+94,19106,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Regular,Bom,Bom,Bom,Regular,BR-101,135.0,C,135,136,2,Pavimentada,2026-09-23,47.5,6.25,35.125,Regular,5085.0,123.7,141.3,101BSE1290,,False,2
+95,19106,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Regular,Bom,Bom,Bom,Regular,BR-101,142.0,C,142,143,2,Pavimentada,2026-09-23,47.5,6.25,35.125,Regular,5084.0,141.3,146.5,101BSE1300,,False,2
+96,19106,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Regular,Bom,Bom,Bom,Regular,BR-101,144.0,C,144,145,2,Pavimentada,2026-09-23,47.5,6.25,35.125,Regular,5084.0,141.3,146.5,101BSE1300,,False,2
+97,19106,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Bom,Bom,Bom,Bom,Regular,BR-101,145.0,C,145,146,2,Pavimentada,2026-09-23,42.5,6.25,31.625,Regular,5084.0,141.3,146.5,101BSE1300,,False,2
+98,19109,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Regular,Ruim,Ruim,Bom,Ruim,BR-235,24.0,D,25,24,1,Pavimentada,2026-09-18,47.5,37.5,44.5,Regular,4279.0,8.3,26.3,235BSE0050,,False,2
+99,19109,SE,"""21 00377/2025""",2026,9,Bom,Pessimo,Regular,Bom,Ruim,Bom,Ruim,BR-235,23.0,D,24,23,1,Pavimentada,2026-09-18,35.0,22.5,31.25,Regular,4279.0,8.3,26.3,235BSE0050,,False,2
+100,19100,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Regular,Ruim,Bom,Bom,Ruim,BR-101,40.0,C,40,41,2,Pavimentada,2026-09-10,32.5,27.5,31.0,Regular,3824.0,34.3,43.0,101BSE1040,,False,2
+101,19109,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Bom,Ruim,Bom,Bom,Regular,BR-235,58.0,C,58,59,1,Pavimentada,2026-09-18,42.5,21.25,36.125,Regular,3582.0,52.9,63.7,235BSE0090,,False,2
+102,19100,SE,"""21 00377/2025""",2026,9,Pessimo,Regular,Bom,Bom,Regular,Bom,Regular,BR-101,46.0,D,47,46,2,Pavimentada,2026-09-10,57.5,11.25,43.625,Regular,3392.0,43.0,47.8,101BSE1050,,False,2
+103,19100,SE,"""21 00377/2025""",2026,9,Ruim,Pessimo,Bom,Bom,Regular,Bom,Regular,BR-101,47.0,D,48,47,2,Pavimentada,2026-09-10,55.0,11.25,41.875,Regular,3392.0,43.0,47.8,101BSE1050,,False,2
+104,19100,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Regular,Bom,Bom,Bom,Ruim,BR-101,35.0,D,36,35,2,Pavimentada,2026-09-10,47.5,12.5,37.0,Regular,3392.0,34.3,43.0,101BSE1040,,False,2
+105,19100,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Regular,Bom,Bom,Bom,Ruim,BR-101,39.0,D,40,39,2,Pavimentada,2026-09-10,47.5,12.5,37.0,Regular,3392.0,34.3,43.0,101BSE1040,,False,2
+106,19100,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Bom,Bom,Bom,Bom,Ruim,BR-101,42.0,D,43,42,2,Pavimentada,2026-09-10,42.5,12.5,33.5,Regular,3392.0,34.3,43.0,101BSE1040,,False,2
+107,19100,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Regular,Bom,Bom,Bom,Pessimo,BR-101,33.0,C,33,34,2,Pavimentada,2026-09-10,32.5,25.0,30.25,Regular,2771.0,24.1,34.3,101BSE1030,,False,2
+108,19100,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Bom,Bom,Bom,Bom,Ruim,BR-101,25.0,D,26,25,2,Pavimentada,2026-09-10,42.5,12.5,33.5,Regular,2758.0,24.1,34.3,101BSE1030,,False,2
+109,19100,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Bom,Bom,Bom,Bom,Regular,BR-101,34.0,D,35,34,2,Pavimentada,2026-09-10,42.5,6.25,31.625,Regular,2758.0,24.1,34.3,101BSE1030,,False,2
+110,19100,SE,"""21 00377/2025""",2026,9,Pessimo,Bom,Regular,Ruim,Bom,Bom,Bom,BR-101,8.0,D,9,8,2,Pavimentada,2026-09-10,55.0,15.0,43.0,Regular,2377.0,3.2,8.6,101BSE0950,,False,2
+111,19100,SE,"""21 00377/2025""",2026,9,Ruim,Ruim,Regular,Bom,Ruim,Bom,Ruim,BR-101,3.0,D,4,3,2,Pavimentada,2026-09-10,45.0,22.5,38.25,Regular,2377.0,1.2,3.2,101BSE0930,,False,2
+112,19107,SE,"""21 00377/2025""",2026,9,Pessimo,Bom,Regular,Ruim,Regular,Bom,Bom,BR-101,195.0,C,195,196,1,Pavimentada,2026-09-23,55.0,20.0,44.5,Regular,2358.0,183.2,199.7,101BSE1370,21 00087/2026,True,2
+113,19107,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Regular,Ruim,Ruim,Bom,Regular,BR-101,191.0,C,191,192,1,Pavimentada,2026-09-23,47.5,31.25,42.625,Regular,2358.0,183.2,199.7,101BSE1370,21 00087/2026,True,2
+114,19107,SE,"""21 00377/2025""",2026,9,Ruim,Pessimo,Bom,Bom,Bom,Bom,Regular,BR-101,171.0,C,171,172,1,Pavimentada,2026-09-23,55.0,6.25,40.375,Regular,2317.0,153.9,174.5,101BSE1330,,False,2
+115,19107,SE,"""21 00377/2025""",2026,9,Ruim,Ruim,Bom,Ruim,Ruim,Bom,Ruim,BR-101,159.0,C,159,160,1,Pavimentada,2026-09-23,40.0,37.5,39.25,Regular,2317.0,153.9,174.5,101BSE1330,,False,2
+116,19107,SE,"""21 00377/2025""",2026,9,Ruim,Regular,Regular,Ruim,Ruim,Bom,Ruim,BR-101,158.0,C,158,159,1,Pavimentada,2026-09-23,37.5,37.5,37.5,Regular,2317.0,153.9,174.5,101BSE1330,,False,2
+117,19107,SE,"""21 00377/2025""",2026,9,Ruim,Bom,Regular,Ruim,Regular,Bom,Ruim,BR-101,160.0,C,160,161,1,Pavimentada,2026-09-23,30.0,32.5,30.75,Regular,2317.0,153.9,174.5,101BSE1330,,False,2
+118,19107,SE,"""21 00377/2025""",2026,9,Pessimo,Bom,Bom,Ruim,Ruim,Bom,Ruim,BR-101,156.0,D,157,156,1,Pavimentada,2026-09-23,50.0,37.5,46.25,Regular,2261.0,153.9,174.5,101BSE1330,,False,2
+119,19107,SE,"""21 00377/2025""",2026,9,Ruim,Ruim,Regular,Ruim,Ruim,Bom,Ruim,BR-101,157.0,D,158,157,1,Pavimentada,2026-09-23,45.0,37.5,42.75,Regular,2261.0,153.9,174.5,101BSE1330,,False,2
+120,19107,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Bom,Ruim,Ruim,Bom,Ruim,BR-101,159.0,D,160,159,1,Pavimentada,2026-09-23,42.5,37.5,41.0,Regular,2261.0,153.9,174.5,101BSE1330,,False,2
+121,19107,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Bom,Ruim,Bom,Bom,Regular,BR-101,167.0,D,168,167,1,Pavimentada,2026-09-23,42.5,21.25,36.125,Regular,2261.0,153.9,174.5,101BSE1330,,False,2
+122,19107,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Bom,Bom,Ruim,Bom,Regular,BR-101,166.0,D,167,166,1,Pavimentada,2026-09-23,42.5,16.25,34.625,Regular,2261.0,153.9,174.5,101BSE1330,,False,2
+123,19107,SE,"""21 00377/2025""",2026,9,Ruim,Ruim,Bom,Bom,Regular,Bom,Regular,BR-101,164.0,D,165,164,1,Pavimentada,2026-09-23,40.0,11.25,31.375,Regular,2261.0,153.9,174.5,101BSE1330,,False,2
+124,19107,SE,"""21 00377/2025""",2026,9,Ruim,Bom,Regular,Ruim,Regular,Bom,Ruim,BR-101,154.0,D,155,154,1,Pavimentada,2026-09-23,30.0,32.5,30.75,Regular,2261.0,153.9,174.5,101BSE1330,,False,2
+125,19107,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Bom,Ruim,Ruim,Bom,Ruim,BR-101,158.0,D,159,158,1,Pavimentada,2026-09-23,27.5,37.5,30.5,Regular,2261.0,153.9,174.5,101BSE1330,,False,2
+126,19107,SE,"""21 00377/2025""",2026,9,Ruim,Pessimo,Regular,Ruim,Regular,Bom,Bom,BR-101,205.0,C,205,206,1,Pavimentada,2026-09-23,60.0,20.0,48.0,Regular,2256.0,199.7,206.1,101BSE1390,21 00087/2026,True,2
+127,19107,SE,"""21 00377/2025""",2026,9,Ruim,Ruim,Bom,Ruim,Regular,Regular,Ruim,BR-101,206.0,C,206,207,1,Pavimentada,2026-09-23,40.0,38.75,39.625,Regular,2256.0,199.7,206.1,101BSE1390,21 00087/2026,True,2
+128,19107,SE,"""21 00377/2025""",2026,9,Ruim,Ruim,Regular,Ruim,Regular,Bom,Regular,BR-101,202.0,C,202,203,1,Pavimentada,2026-09-23,45.0,26.25,39.375,Regular,2256.0,199.7,206.1,101BSE1390,21 00087/2026,True,2
+129,19107,SE,"""21 00377/2025""",2026,9,Ruim,Regular,Regular,Bom,Ruim,Bom,Ruim,BR-101,182.0,D,183,182,1,Pavimentada,2026-09-23,37.5,22.5,33.0,Regular,2199.0,174.5,183.2,101BSE1350,,False,2
+130,19107,SE,"""21 00377/2025""",2026,9,Ruim,Pessimo,Bom,Bom,Regular,Regular,Regular,BR-101,188.0,D,189,188,1,Pavimentada,2026-09-23,55.0,17.5,43.75,Regular,2106.0,183.2,199.7,101BSE1370,,False,2
+131,19107,SE,"""21 00377/2025""",2026,9,Ruim,Ruim,Bom,Ruim,Ruim,Bom,Regular,BR-101,189.0,D,190,189,1,Pavimentada,2026-09-23,40.0,31.25,37.375,Regular,2106.0,183.2,199.7,101BSE1370,21 00087/2026,True,2
+132,19107,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Regular,Ruim,Ruim,Bom,Regular,BR-101,187.0,D,188,187,1,Pavimentada,2026-09-23,32.5,31.25,32.125,Regular,2106.0,183.2,199.7,101BSE1370,,False,2
+133,19107,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Regular,Ruim,Regular,Bom,Regular,BR-101,196.0,D,197,196,1,Pavimentada,2026-09-23,32.5,26.25,30.625,Regular,2106.0,183.2,199.7,101BSE1370,21 00087/2026,True,2
+134,19107,SE,"""21 00377/2025""",2026,9,Ruim,Pessimo,Regular,Ruim,Regular,Bom,Bom,BR-101,205.0,D,206,205,1,Pavimentada,2026-09-23,60.0,20.0,48.0,Regular,2063.0,199.7,206.1,101BSE1390,21 00087/2026,True,2
+135,19107,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Regular,Ruim,Regular,Bom,Ruim,BR-101,206.0,D,207,206,1,Pavimentada,2026-09-23,47.5,32.5,43.0,Regular,2063.0,199.7,206.1,101BSE1390,21 00087/2026,True,2
+136,19107,SE,"""21 00377/2025""",2026,9,Ruim,Regular,Regular,Ruim,Regular,Bom,Ruim,BR-101,204.0,D,205,204,1,Pavimentada,2026-09-23,37.5,32.5,36.0,Regular,2063.0,199.7,206.1,101BSE1390,21 00087/2026,True,2
+137,19107,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Bom,Ruim,Regular,Bom,Bom,BR-101,203.0,D,204,203,1,Pavimentada,2026-09-23,42.5,20.0,35.75,Regular,2063.0,199.7,206.1,101BSE1390,21 00087/2026,True,2
+138,19109,SE,"""21 00377/2025""",2026,9,Bom,Pessimo,Regular,Ruim,Regular,Bom,Regular,BR-235,74.0,D,75,74,1,Pavimentada,2026-09-18,35.0,26.25,32.375,Regular,1688.0,63.7,83.5,235BSE0110,,False,2
+139,19109,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Regular,Ruim,Bom,Bom,Regular,BR-235,99.0,C,99,100,1,Pavimentada,2026-09-18,47.5,21.25,39.625,Regular,1269.0,85.6,108.7,235BSE0150,,False,2
+140,19109,SE,"""21 00377/2025""",2026,9,Pessimo,Bom,Bom,Bom,Ruim,Bom,Bom,BR-235,98.0,C,98,99,1,Pavimentada,2026-09-18,50.0,10.0,38.0,Regular,1269.0,85.6,108.7,235BSE0150,,False,2
+141,19109,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Bom,Ruim,Ruim,Bom,Bom,BR-235,100.0,D,101,100,1,Pavimentada,2026-09-18,42.5,25.0,37.25,Regular,1222.0,85.6,108.7,235BSE0150,,False,2
+142,19109,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Bom,Bom,Ruim,Bom,Bom,BR-235,88.0,D,89,88,1,Pavimentada,2026-09-18,42.5,10.0,32.75,Regular,1222.0,85.6,108.7,235BSE0150,,False,2
+143,19109,SE,"""21 00377/2025""",2026,9,Pessimo,Bom,Bom,Bom,Regular,Bom,Ruim,BR-235,112.0,C,112,113,1,Pavimentada,2026-09-18,50.0,17.5,40.25,Regular,782.0,108.7,114.8,235BSE0170,,False,2
+144,19109,SE,"""21 00377/2025""",2026,9,Pessimo,Bom,Bom,Bom,Bom,Bom,Bom,BR-235,111.0,C,111,112,1,Pavimentada,2026-09-18,50.0,0.0,35.0,Regular,782.0,108.7,114.8,235BSE0170,,False,2
+145,19106,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Regular,Bom,Bom,Bom,Ruim,BR-101,90.0,D,91,90,2,Pavimentada,2026-09-10,20.0,12.5,17.75,Bom,14372.0,89.4,91.5,101BSE1210,,False,3
+146,19106,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Ruim,Regular,Bom,Regular,BR-101,91.0,D,92,91,2,Pavimentada,2026-09-23,5.0,26.25,11.375,Bom,14372.0,89.4,91.5,101BSE1210,,False,3
+147,19106,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Ruim,Regular,Bom,Regular,BR-101,91.0,C,91,92,2,Pavimentada,2026-09-23,5.0,26.25,11.375,Bom,14236.0,89.4,91.5,101BSE1210,,False,3
+148,19106,SE,"""21 00377/2025""",2026,9,Ruim,Regular,Regular,Bom,Regular,Bom,Regular,BR-101,79.0,C,79,80,2,Pavimentada,2026-09-10,37.5,11.25,29.625,Bom,11787.0,77.6,81.5,101BSE1170,,False,3
+149,19106,SE,"""21 00377/2025""",2026,9,Regular,Regular,Bom,Bom,Regular,Bom,Ruim,BR-101,81.0,C,81,82,2,Pavimentada,2026-09-10,20.0,17.5,19.25,Bom,11787.0,77.6,81.5,101BSE1170,,False,3
+150,19106,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Regular,Bom,Bom,Bom,Ruim,BR-101,105.0,C,105,106,2,Pavimentada,2026-09-23,32.5,12.5,26.5,Bom,11686.0,103.2,108.3,101BSE1250,,False,3
+151,19106,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Regular,Bom,Bom,Bom,Ruim,BR-101,108.0,C,108,109,2,Pavimentada,2026-09-23,32.5,12.5,26.5,Bom,11686.0,103.2,108.3,101BSE1250,,False,3
+152,19106,SE,"""21 00377/2025""",2026,9,Regular,Regular,Regular,Ruim,Bom,Bom,Ruim,BR-101,106.0,C,106,107,2,Pavimentada,2026-09-23,25.0,27.5,25.75,Bom,11686.0,103.2,108.3,101BSE1250,,False,3
+153,19106,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Regular,Bom,Ruim,Bom,Bom,BR-101,109.0,C,109,110,2,Pavimentada,2026-09-23,32.5,10.0,25.75,Bom,11685.0,108.3,114.5,101BSE1260,,False,3
+154,19106,SE,"""21 00377/2025""",2026,9,Regular,Regular,Regular,Bom,Bom,Bom,Ruim,BR-101,114.0,C,114,115,2,Pavimentada,2026-09-23,25.0,12.5,21.25,Bom,11685.0,108.3,114.5,101BSE1260,,False,3
+155,19106,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Regular,Bom,Ruim,Bom,Ruim,BR-101,80.0,D,81,80,2,Pavimentada,2026-09-10,20.0,22.5,20.75,Bom,11486.0,77.6,81.5,101BSE1170,,False,3
+156,19106,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Bom,Bom,Bom,Bom,Regular,BR-101,107.0,D,108,107,2,Pavimentada,2026-09-23,15.0,6.25,12.375,Bom,11459.0,103.2,108.3,101BSE1250,,False,3
+157,19106,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Bom,Bom,Ruim,BR-101,108.0,D,109,108,2,Pavimentada,2026-09-23,5.0,12.5,7.25,Bom,11459.0,103.2,108.3,101BSE1250,,False,3
+158,19106,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Ruim,BR-101,105.0,D,106,105,2,Pavimentada,2026-09-23,0.0,12.5,3.75,Bom,11459.0,103.2,108.3,101BSE1250,,False,3
+159,19106,SE,"""21 00377/2025""",2026,9,Ruim,Bom,Bom,Bom,Bom,Bom,Ruim,BR-101,111.0,D,112,111,2,Pavimentada,2026-09-23,25.0,12.5,21.25,Bom,11458.0,108.3,114.5,101BSE1260,,False,3
+160,19106,SE,"""21 00377/2025""",2026,9,Ruim,Bom,Bom,Bom,Bom,Bom,Ruim,BR-101,114.0,D,115,114,2,Pavimentada,2026-09-23,25.0,12.5,21.25,Bom,11458.0,108.3,114.5,101BSE1260,,False,3
+161,19106,SE,"""21 00377/2025""",2026,9,Ruim,Bom,Bom,Bom,Regular,Bom,Regular,BR-101,113.0,D,114,113,2,Pavimentada,2026-09-23,25.0,11.25,20.875,Bom,11458.0,108.3,114.5,101BSE1260,,False,3
+162,19106,SE,"""21 00377/2025""",2026,9,Ruim,Bom,Bom,Bom,Ruim,Bom,Bom,BR-101,109.0,D,110,109,2,Pavimentada,2026-09-23,25.0,10.0,20.5,Bom,11458.0,108.3,114.5,101BSE1260,,False,3
+163,19106,SE,"""21 00377/2025""",2026,9,Regular,Regular,Bom,Ruim,Regular,Bom,Bom,BR-101,110.0,D,111,110,2,Pavimentada,2026-09-23,20.0,20.0,20.0,Bom,11458.0,108.3,114.5,101BSE1260,,False,3
+164,19106,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Regular,Ruim,Regular,Bom,Pessimo,BR-101,86.0,D,87,86,2,Pavimentada,2026-09-10,20.0,45.0,27.5,Bom,11160.0,85.7,89.4,101BSE1200,,False,3
+165,19106,SE,"""21 00377/2025""",2026,9,Regular,Regular,Regular,Bom,Bom,Bom,Pessimo,BR-101,89.0,D,90,89,2,Pavimentada,2026-09-10,25.0,25.0,25.0,Bom,11160.0,85.7,89.4,101BSE1200,,False,3
+166,19106,SE,"""21 00377/2025""",2026,9,Regular,Bom,Regular,Bom,Regular,Bom,Ruim,BR-101,88.0,D,89,88,2,Pavimentada,2026-09-10,17.5,17.5,17.5,Bom,11160.0,85.7,89.4,101BSE1200,,False,3
+167,19106,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Bom,Bom,Bom,Ruim,BR-101,87.0,D,88,87,2,Pavimentada,2026-09-10,12.5,12.5,12.5,Bom,11160.0,85.7,89.4,101BSE1200,,False,3
+168,19106,SE,"""21 00377/2025""",2026,9,Ruim,Bom,Regular,Bom,Regular,Bom,Ruim,BR-101,88.0,C,88,89,2,Pavimentada,2026-09-10,30.0,17.5,26.25,Bom,10973.0,85.7,89.4,101BSE1200,,False,3
+169,19106,SE,"""21 00377/2025""",2026,9,Regular,Bom,Regular,Bom,Bom,Bom,Pessimo,BR-101,89.0,C,89,90,2,Pavimentada,2026-09-10,17.5,25.0,19.75,Bom,10973.0,85.7,89.4,101BSE1200,,False,3
+170,19106,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Ruim,Regular,Bom,Pessimo,BR-101,86.0,C,86,87,2,Pavimentada,2026-09-10,5.0,45.0,17.0,Bom,10973.0,85.7,89.4,101BSE1200,,False,3
+171,19106,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Regular,Bom,Ruim,Bom,Regular,BR-101,102.0,D,103,102,2,Pavimentada,2026-09-23,32.5,16.25,27.625,Bom,10412.0,91.5,103.2,101BSE1230,,False,3
+172,19106,SE,"""21 00377/2025""",2026,9,Bom,Pessimo,Bom,Bom,Bom,Bom,Ruim,BR-101,93.0,D,94,93,2,Pavimentada,2026-09-23,30.0,12.5,24.75,Bom,10412.0,91.5,103.2,101BSE1230,,False,3
+173,19106,SE,"""21 00377/2025""",2026,9,Ruim,Bom,Regular,Bom,Bom,Bom,Ruim,BR-101,94.0,D,95,94,2,Pavimentada,2026-09-23,30.0,12.5,24.75,Bom,10412.0,91.5,103.2,101BSE1230,,False,3
+174,19106,SE,"""21 00377/2025""",2026,9,Ruim,Regular,Bom,Bom,Bom,Bom,Regular,BR-101,101.0,D,102,101,2,Pavimentada,2026-09-23,32.5,6.25,24.625,Bom,10412.0,91.5,103.2,101BSE1230,,False,3
+175,19106,SE,"""21 00377/2025""",2026,9,Ruim,Bom,Bom,Bom,Ruim,Bom,Ruim,BR-101,96.0,D,97,96,2,Pavimentada,2026-09-23,25.0,22.5,24.25,Bom,10412.0,91.5,103.2,101BSE1230,,False,3
+176,19106,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Bom,Bom,Ruim,Bom,Regular,BR-101,92.0,D,93,92,2,Pavimentada,2026-09-23,15.0,16.25,15.375,Bom,10412.0,91.5,103.2,101BSE1230,,False,3
+177,19106,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Ruim,Bom,Regular,BR-101,98.0,D,99,98,2,Pavimentada,2026-09-23,12.5,16.25,13.625,Bom,10412.0,91.5,103.2,101BSE1230,,False,3
+178,19106,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Bom,Bom,Ruim,BR-101,97.0,D,98,97,2,Pavimentada,2026-09-23,12.5,12.5,12.5,Bom,10412.0,91.5,103.2,101BSE1230,,False,3
+179,19106,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Ruim,BR-101,95.0,D,96,95,2,Pavimentada,2026-09-23,0.0,22.5,6.75,Bom,10412.0,91.5,103.2,101BSE1230,,False,3
+180,19106,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Regular,Bom,Ruim,BR-101,103.0,D,104,103,2,Pavimentada,2026-09-23,0.0,17.5,5.25,Bom,10412.0,91.5,103.2,101BSE1230,,False,3
+181,19106,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Ruim,BR-101,99.0,D,100,99,2,Pavimentada,2026-09-23,0.0,12.5,3.75,Bom,10412.0,91.5,103.2,101BSE1230,,False,3
+182,19106,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Ruim,BR-101,100.0,D,101,100,2,Pavimentada,2026-09-23,0.0,12.5,3.75,Bom,10412.0,91.5,103.2,101BSE1230,,False,3
+183,19106,SE,"""21 00377/2025""",2026,9,Regular,Regular,Bom,Ruim,Regular,Bom,Regular,BR-101,82.0,D,83,82,2,Pavimentada,2026-09-10,20.0,26.25,21.875,Bom,10148.0,81.5,85.7,101BSE1190,,False,3
+184,19106,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Bom,Bom,Regular,Bom,Pessimo,BR-101,85.0,D,86,85,2,Pavimentada,2026-09-10,15.0,30.0,19.5,Bom,10148.0,81.5,85.7,101BSE1190,,False,3
+185,19106,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Ruim,Regular,Bom,Ruim,BR-101,84.0,D,85,84,2,Pavimentada,2026-09-10,5.0,32.5,13.25,Bom,10148.0,81.5,85.7,101BSE1190,,False,3
+186,19106,SE,"""21 00377/2025""",2026,9,Bom,Pessimo,Regular,Bom,Ruim,Bom,Regular,BR-101,98.0,C,98,99,2,Pavimentada,2026-09-23,35.0,16.25,29.375,Bom,10123.0,91.5,103.2,101BSE1230,,False,3
+187,19106,SE,"""21 00377/2025""",2026,9,Bom,Pessimo,Bom,Bom,Ruim,Bom,Regular,BR-101,92.0,C,92,93,2,Pavimentada,2026-09-23,30.0,16.25,25.875,Bom,10123.0,91.5,103.2,101BSE1230,,False,3
+188,19106,SE,"""21 00377/2025""",2026,9,Regular,Regular,Bom,Bom,Regular,Bom,Pessimo,BR-101,85.0,C,85,86,2,Pavimentada,2026-09-10,20.0,30.0,23.0,Bom,10123.0,81.5,85.7,101BSE1190,,False,3
+189,19106,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Bom,Ruim,Bom,Ruim,BR-101,96.0,C,96,97,2,Pavimentada,2026-09-23,12.5,22.5,15.5,Bom,10123.0,91.5,103.2,101BSE1230,,False,3
+190,19106,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Bom,Bom,Bom,Ruim,BR-101,94.0,C,94,95,2,Pavimentada,2026-09-23,12.5,12.5,12.5,Bom,10123.0,91.5,103.2,101BSE1230,,False,3
+191,19106,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Bom,Ruim,Bom,Ruim,BR-101,93.0,C,93,94,2,Pavimentada,2026-09-23,7.5,22.5,12.0,Bom,10123.0,91.5,103.2,101BSE1230,,False,3
+192,19106,SE,"""21 00377/2025""",2026,9,Bom,Pessimo,Regular,Bom,Regular,Bom,Ruim,BR-101,71.0,C,71,72,2,Pavimentada,2026-09-10,35.0,17.5,29.75,Bom,8590.0,69.5,77.6,101BSE1150,21 00409/2021; 21 00820/2025,True,3
+193,19106,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Bom,Regular,Bom,Ruim,BR-101,75.0,C,75,76,2,Pavimentada,2026-09-10,12.5,17.5,14.0,Bom,8590.0,69.5,77.6,101BSE1150,21 00409/2021; 21 00820/2025,True,3
+194,19106,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Bom,BR-101,77.0,C,77,78,2,Pavimentada,2026-09-10,0.0,0.0,0.0,Bom,8590.0,69.5,77.6,101BSE1150,21 00409/2021; 21 00820/2025,True,3
+195,19106,SE,"""21 00377/2025""",2026,9,Regular,Bom,Regular,Bom,Regular,Bom,Pessimo,BR-101,77.0,D,78,77,2,Pavimentada,2026-09-10,17.5,30.0,21.25,Bom,8442.0,69.5,77.6,101BSE1150,21 00409/2021; 21 00820/2025,True,3
+196,19106,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Bom,Regular,Bom,Pessimo,BR-101,76.0,D,77,76,2,Pavimentada,2026-09-10,7.5,30.0,14.25,Bom,8442.0,69.5,77.6,101BSE1150,21 00409/2021; 21 00820/2025,True,3
+197,19106,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Regular,Bom,Pessimo,BR-101,74.0,D,75,74,2,Pavimentada,2026-09-10,0.0,45.0,13.5,Bom,8442.0,69.5,77.6,101BSE1150,21 00409/2021; 21 00820/2025,True,3
+198,19106,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Bom,Bom,Pessimo,BR-101,72.0,D,73,72,2,Pavimentada,2026-09-10,5.0,25.0,11.0,Bom,8442.0,69.5,77.6,101BSE1150,21 00409/2021; 21 00820/2025,True,3
+199,19592,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Pessimo,BR-101,70.0,D,71,70,1,Pavimentada,2026-09-10,0.0,25.0,7.5,Bom,8442.0,69.5,77.6,101BSE1150,21 00409/2021; 21 00820/2025,True,3
+200,19106,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Regular,Bom,Ruim,BR-101,71.0,D,72,71,2,Pavimentada,2026-09-10,0.0,17.5,5.25,Bom,8442.0,69.5,77.6,101BSE1150,21 00409/2021; 21 00820/2025,True,3
+201,19106,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Regular,Bom,Ruim,BR-101,75.0,D,76,75,2,Pavimentada,2026-09-10,0.0,17.5,5.25,Bom,8442.0,69.5,77.6,101BSE1150,21 00409/2021; 21 00820/2025,True,3
+202,19106,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Regular,Bom,Regular,BR-101,73.0,D,74,73,2,Pavimentada,2026-09-10,0.0,11.25,3.375,Bom,8442.0,69.5,77.6,101BSE1150,21 00409/2021; 21 00820/2025,True,3
+203,19592,SE,"""21 00377/2025""",2026,9,Ruim,Bom,Regular,Ruim,Bom,Bom,Ruim,BR-101,69.0,D,70,69,1,Pavimentada,2026-09-10,30.0,27.5,29.25,Bom,7601.0,68.4,69.5,101BSE1140,21 00409/2021; 21 00820/2025,True,3
+204,19106,SE,"""21 00377/2025""",2026,9,Regular,Regular,Regular,Bom,Ruim,Bom,Ruim,BR-101,120.0,D,121,120,2,Pavimentada,2026-09-23,25.0,22.5,24.25,Bom,7400.0,118.4,123.7,101BSE1280,,False,3
+205,19102,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Ruim,Ruim,Bom,Pessimo,BR-101,64.0,C,64,65,2,Pavimentada,2026-09-10,7.5,50.0,20.25,Bom,7337.0,63.3,68.4,101BSE1130,21 00409/2021; 21 00820/2025,True,3
+206,19102,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Ruim,Bom,Pessimo,BR-101,66.0,C,66,67,2,Pavimentada,2026-09-10,0.0,50.0,15.0,Bom,7337.0,63.3,68.4,101BSE1130,21 00409/2021; 21 00820/2025,True,3
+207,19102,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Bom,Bom,Regular,BR-101,67.0,C,67,68,2,Pavimentada,2026-09-10,0.0,21.25,6.375,Bom,7337.0,63.3,68.4,101BSE1130,21 00409/2021; 21 00820/2025,True,3
+208,19592,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Bom,Bom,Regular,BR-101,68.0,C,68,69,1,Pavimentada,2026-09-10,0.0,21.25,6.375,Bom,7337.0,63.3,68.4,101BSE1130,21 00409/2021; 21 00820/2025,True,3
+209,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Ruim,Bom,Ruim,BR-235,50.0,D,51,50,1,Pavimentada,2026-09-18,5.0,22.5,10.25,Bom,7144.0,43.8,51.7,235BSE0065,,False,3
+210,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Bom,Bom,Regular,BR-235,44.0,D,45,44,1,Pavimentada,2026-09-18,0.0,21.25,6.375,Bom,7144.0,43.8,51.7,235BSE0065,,False,3
+211,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Ruim,BR-235,47.0,D,48,47,1,Pavimentada,2026-09-18,0.0,12.5,3.75,Bom,7144.0,43.8,51.7,235BSE0065,,False,3
+212,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Ruim,BR-235,49.0,D,50,49,1,Pavimentada,2026-09-18,0.0,12.5,3.75,Bom,7144.0,43.8,51.7,235BSE0065,,False,3
+213,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Ruim,BR-235,51.0,D,52,51,1,Pavimentada,2026-09-18,0.0,12.5,3.75,Bom,7144.0,43.8,51.7,235BSE0065,,False,3
+214,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Regular,BR-235,48.0,D,49,48,1,Pavimentada,2026-09-18,0.0,6.25,1.875,Bom,7144.0,43.8,51.7,235BSE0065,,False,3
+215,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Bom,BR-235,45.0,D,46,45,1,Pavimentada,2026-09-18,0.0,0.0,0.0,Bom,7144.0,43.8,51.7,235BSE0065,,False,3
+216,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Bom,BR-235,46.0,D,47,46,1,Pavimentada,2026-09-18,0.0,0.0,0.0,Bom,7144.0,43.8,51.7,235BSE0065,,False,3
+217,19106,SE,"""21 00377/2025""",2026,9,Regular,Regular,Bom,Bom,Regular,Bom,Ruim,BR-101,116.0,C,116,117,2,Pavimentada,2026-09-23,20.0,17.5,19.25,Bom,7124.0,114.5,118.4,101BSE1270,,False,3
+218,19592,SE,"""21 00377/2025""",2026,9,Regular,Bom,Regular,Ruim,Bom,Bom,Regular,BR-101,68.0,D,69,68,1,Pavimentada,2026-09-10,17.5,21.25,18.625,Bom,7038.0,63.3,68.4,101BSE1130,21 00409/2021; 21 00820/2025,True,3
+219,19102,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Ruim,Ruim,Bom,Pessimo,BR-101,64.0,D,65,64,2,Pavimentada,2026-09-10,5.0,50.0,18.5,Bom,7038.0,63.3,68.4,101BSE1130,21 00409/2021; 21 00820/2025,True,3
+220,19102,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Ruim,Bom,Pessimo,BR-101,66.0,D,67,66,2,Pavimentada,2026-09-10,0.0,50.0,15.0,Bom,7038.0,63.3,68.4,101BSE1130,21 00409/2021; 21 00820/2025,True,3
+221,19102,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Bom,Bom,Ruim,BR-101,65.0,D,66,65,2,Pavimentada,2026-09-10,12.5,12.5,12.5,Bom,7038.0,63.3,68.4,101BSE1130,21 00409/2021; 21 00820/2025,True,3
+222,19102,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Bom,Bom,Regular,BR-101,67.0,D,68,67,2,Pavimentada,2026-09-10,0.0,21.25,6.375,Bom,7038.0,63.3,68.4,101BSE1130,21 00409/2021; 21 00820/2025,True,3
+223,19108,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Bom,Bom,Ruim,Bom,Ruim,BR-235,5.0,D,6,5,2,Pavimentada,2026-09-18,27.5,22.5,26.0,Bom,6809.0,1.7,6.2,235BSE0010,,False,3
+224,19108,SE,"""21 00377/2025""",2026,9,Regular,Regular,Bom,Bom,Bom,Bom,Regular,BR-235,1.0,D,2,1,2,Pavimentada,2026-09-18,20.0,6.25,15.875,Bom,6809.0,0.0,1.7,235BSE0005,,False,3
+225,19108,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Bom,Ruim,Bom,Regular,BR-235,3.0,D,4,3,2,Pavimentada,2026-09-18,7.5,16.25,10.125,Bom,6809.0,1.7,6.2,235BSE0010,,False,3
+226,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Ruim,BR-235,6.0,D,7,6,1,Pavimentada,2026-09-18,0.0,22.5,6.75,Bom,6809.0,1.7,6.2,235BSE0010,,False,3
+227,19108,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Regular,Bom,Ruim,BR-235,4.0,D,5,4,2,Pavimentada,2026-09-18,0.0,17.5,5.25,Bom,6809.0,1.7,6.2,235BSE0010,,False,3
+228,19108,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Regular,BR-235,2.0,D,3,2,2,Pavimentada,2026-09-18,0.0,16.25,4.875,Bom,6809.0,1.7,6.2,235BSE0010,,False,3
+229,19108,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Regular,BR-235,0.0,D,1,0,2,Pavimentada,2026-09-18,0.0,6.25,1.875,Bom,6809.0,0.0,1.7,235BSE0005,,False,3
+230,19108,SE,"""21 00377/2025""",2026,9,Ruim,Bom,Bom,Bom,Bom,Bom,Regular,BR-235,1.0,C,1,2,2,Pavimentada,2026-09-18,25.0,6.25,19.375,Bom,6656.0,0.0,1.7,235BSE0005,,False,3
+231,19108,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Ruim,BR-235,5.0,C,5,6,2,Pavimentada,2026-09-18,0.0,22.5,6.75,Bom,6656.0,1.7,6.2,235BSE0010,,False,3
+232,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Ruim,BR-235,6.0,C,6,7,1,Pavimentada,2026-09-18,0.0,22.5,6.75,Bom,6656.0,1.7,6.2,235BSE0010,,False,3
+233,19108,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Bom,Bom,Regular,BR-235,0.0,C,0,1,2,Pavimentada,2026-09-18,5.0,6.25,5.375,Bom,6656.0,0.0,1.7,235BSE0005,,False,3
+234,19108,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Regular,Bom,Ruim,BR-235,4.0,C,4,5,2,Pavimentada,2026-09-18,0.0,17.5,5.25,Bom,6656.0,1.7,6.2,235BSE0010,,False,3
+235,19108,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Regular,BR-235,2.0,C,2,3,2,Pavimentada,2026-09-18,0.0,16.25,4.875,Bom,6656.0,1.7,6.2,235BSE0010,,False,3
+236,19108,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Regular,BR-235,3.0,C,3,4,2,Pavimentada,2026-09-18,0.0,16.25,4.875,Bom,6656.0,1.7,6.2,235BSE0010,,False,3
+237,19101,SE,"""21 00377/2025""",2026,9,Regular,Regular,Regular,Ruim,Bom,Bom,Ruim,BR-101,57.0,C,57,58,1,Pavimentada,2026-09-10,25.0,27.5,25.75,Bom,6425.0,54.8,59.0,101BSE1090,21 00409/2021; 21 00820/2025,True,3
+238,19101,SE,"""21 00377/2025""",2026,9,Regular,Bom,Regular,Ruim,Bom,Bom,Ruim,BR-101,55.0,C,55,56,1,Pavimentada,2026-09-10,17.5,27.5,20.5,Bom,6425.0,54.8,59.0,101BSE1090,21 00409/2021; 21 00820/2025,True,3
+239,19101,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Ruim,Bom,Bom,Bom,BR-101,58.0,C,58,59,1,Pavimentada,2026-09-10,12.5,15.0,13.25,Bom,6425.0,54.8,59.0,101BSE1090,21 00409/2021; 21 00820/2025,True,3
+240,19101,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Ruim,Bom,Bom,BR-101,59.0,C,59,60,1,Pavimentada,2026-09-10,0.0,25.0,7.5,Bom,6425.0,54.8,59.0,101BSE1090,21 00409/2021; 21 00820/2025,True,3
+241,19101,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Ruim,Ruim,Bom,Bom,BR-101,59.0,D,60,59,1,Pavimentada,2026-09-10,5.0,25.0,11.0,Bom,6147.0,54.8,59.0,101BSE1090,21 00409/2021; 21 00820/2025,True,3
+242,19102,SE,"""21 00377/2025""",2026,9,Regular,Regular,Bom,Bom,Regular,Regular,Ruim,BR-101,63.0,C,63,64,2,Pavimentada,2026-09-10,20.0,23.75,21.125,Bom,6064.0,59.0,63.3,101BSE1110,21 00409/2021; 21 00820/2025,True,3
+243,19102,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Ruim,Ruim,Bom,Pessimo,BR-101,61.0,C,61,62,2,Pavimentada,2026-09-10,7.5,50.0,20.25,Bom,6064.0,59.0,63.3,101BSE1110,21 00409/2021; 21 00820/2025,True,3
+244,19102,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Ruim,Bom,Pessimo,BR-101,62.0,C,62,63,2,Pavimentada,2026-09-10,5.0,35.0,14.0,Bom,6064.0,59.0,63.3,101BSE1110,21 00409/2021; 21 00820/2025,True,3
+245,19102,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Ruim,Bom,Bom,Bom,BR-101,60.0,C,60,61,2,Pavimentada,2026-09-10,7.5,15.0,9.75,Bom,6064.0,59.0,63.3,101BSE1110,21 00409/2021; 21 00820/2025,True,3
+246,19102,SE,"""21 00377/2025""",2026,9,Ruim,Bom,Bom,Bom,Ruim,Bom,Pessimo,BR-101,62.0,D,63,62,2,Pavimentada,2026-09-10,25.0,35.0,28.0,Bom,5774.0,59.0,63.3,101BSE1110,21 00409/2021; 21 00820/2025,True,3
+247,19102,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Ruim,Bom,Pessimo,BR-101,61.0,D,62,61,2,Pavimentada,2026-09-10,0.0,50.0,15.0,Bom,5774.0,59.0,63.3,101BSE1110,21 00409/2021; 21 00820/2025,True,3
+248,19102,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Regular,Ruim,BR-101,63.0,D,64,63,2,Pavimentada,2026-09-10,0.0,18.75,5.625,Bom,5774.0,59.0,63.3,101BSE1110,21 00409/2021; 21 00820/2025,True,3
+249,19102,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Bom,Bom,Bom,BR-101,60.0,D,61,60,2,Pavimentada,2026-09-10,0.0,15.0,4.5,Bom,5774.0,59.0,63.3,101BSE1110,21 00409/2021; 21 00820/2025,True,3
+250,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Ruim,Bom,Ruim,BR-235,50.0,C,50,51,1,Pavimentada,2026-09-18,5.0,22.5,10.25,Bom,5748.0,43.8,51.7,235BSE0065,,False,3
+251,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Bom,Bom,Ruim,BR-235,49.0,C,49,50,1,Pavimentada,2026-09-18,5.0,12.5,7.25,Bom,5748.0,43.8,51.7,235BSE0065,,False,3
+252,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Bom,Bom,Ruim,BR-235,51.0,C,51,52,1,Pavimentada,2026-09-18,5.0,12.5,7.25,Bom,5748.0,43.8,51.7,235BSE0065,,False,3
+253,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Bom,Bom,Regular,BR-235,44.0,C,44,45,1,Pavimentada,2026-09-18,0.0,21.25,6.375,Bom,5748.0,43.8,51.7,235BSE0065,,False,3
+254,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Bom,Bom,Regular,BR-235,48.0,C,48,49,1,Pavimentada,2026-09-18,5.0,6.25,5.375,Bom,5748.0,43.8,51.7,235BSE0065,,False,3
+255,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Ruim,BR-235,47.0,C,47,48,1,Pavimentada,2026-09-18,0.0,12.5,3.75,Bom,5748.0,43.8,51.7,235BSE0065,,False,3
+256,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Bom,BR-235,45.0,C,45,46,1,Pavimentada,2026-09-18,0.0,0.0,0.0,Bom,5748.0,43.8,51.7,235BSE0065,,False,3
+257,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Bom,BR-235,46.0,C,46,47,1,Pavimentada,2026-09-18,0.0,0.0,0.0,Bom,5748.0,43.8,51.7,235BSE0065,,False,3
+258,19101,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Ruim,Regular,Regular,Ruim,BR-101,52.0,C,52,53,1,Pavimentada,2026-09-10,12.5,38.75,20.375,Bom,5536.0,49.0,54.8,101BSE1080,21 00409/2021; 21 00820/2025,True,3
+259,19100,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Ruim,Bom,Bom,Ruim,BR-101,50.0,C,50,51,2,Pavimentada,2026-09-10,12.5,27.5,17.0,Bom,5536.0,49.0,54.8,101BSE1080,,False,3
+260,19101,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Bom,Bom,Bom,Bom,Ruim,BR-101,53.0,C,53,54,1,Pavimentada,2026-09-10,15.0,12.5,14.25,Bom,5536.0,49.0,54.8,101BSE1080,21 00409/2021; 21 00820/2025,True,3
+261,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Ruim,BR-235,52.0,D,53,52,1,Pavimentada,2026-09-18,0.0,12.5,3.75,Bom,5423.0,51.7,52.9,235BSE0070,,False,3
+262,19106,SE,"""21 00377/2025""",2026,9,Ruim,Bom,Bom,Ruim,Bom,Ruim,Regular,BR-101,139.0,D,140,139,2,Pavimentada,2026-09-23,25.0,33.75,27.625,Bom,5391.0,123.7,141.3,101BSE1290,,False,3
+263,19106,SE,"""21 00377/2025""",2026,9,Ruim,Bom,Regular,Bom,Bom,Bom,Regular,BR-101,135.0,D,136,135,2,Pavimentada,2026-09-23,30.0,6.25,22.875,Bom,5391.0,123.7,141.3,101BSE1290,,False,3
+264,19106,SE,"""21 00377/2025""",2026,9,Regular,Regular,Regular,Bom,Bom,Bom,Regular,BR-101,134.0,D,135,134,2,Pavimentada,2026-09-23,25.0,6.25,19.375,Bom,5391.0,123.7,141.3,101BSE1290,,False,3
+265,19106,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Ruim,Ruim,Bom,Regular,BR-101,140.0,D,141,140,2,Pavimentada,2026-09-23,12.5,31.25,18.125,Bom,5391.0,123.7,141.3,101BSE1290,,False,3
+266,19106,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Ruim,Bom,Bom,Regular,BR-101,127.0,D,128,127,2,Pavimentada,2026-09-23,12.5,21.25,15.125,Bom,5391.0,123.7,141.3,101BSE1290,,False,3
+267,19106,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Bom,Bom,Bom,Bom,Ruim,BR-101,124.0,D,125,124,2,Pavimentada,2026-09-23,15.0,12.5,14.25,Bom,5391.0,123.7,141.3,101BSE1290,,False,3
+268,19106,SE,"""21 00377/2025""",2026,9,Regular,Bom,Regular,Bom,Bom,Bom,Regular,BR-101,138.0,D,139,138,2,Pavimentada,2026-09-23,17.5,6.25,14.125,Bom,5391.0,123.7,141.3,101BSE1290,,False,3
+269,19106,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Ruim,Bom,Regular,BR-101,136.0,D,137,136,2,Pavimentada,2026-09-23,12.5,16.25,13.625,Bom,5391.0,123.7,141.3,101BSE1290,,False,3
+270,19106,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Bom,Bom,Regular,Regular,BR-101,129.0,D,130,129,2,Pavimentada,2026-09-23,12.5,12.5,12.5,Bom,5391.0,123.7,141.3,101BSE1290,,False,3
+271,19106,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Bom,Bom,Ruim,BR-101,130.0,D,131,130,2,Pavimentada,2026-09-23,12.5,12.5,12.5,Bom,5391.0,123.7,141.3,101BSE1290,,False,3
+272,19106,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Bom,Bom,Ruim,BR-101,132.0,D,133,132,2,Pavimentada,2026-09-23,12.5,12.5,12.5,Bom,5391.0,123.7,141.3,101BSE1290,,False,3
+273,19106,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Bom,Bom,Regular,BR-101,133.0,D,134,133,2,Pavimentada,2026-09-23,5.0,6.25,5.375,Bom,5391.0,123.7,141.3,101BSE1290,,False,3
+274,19106,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Regular,BR-101,137.0,D,138,137,2,Pavimentada,2026-09-23,0.0,6.25,1.875,Bom,5391.0,123.7,141.3,101BSE1290,,False,3
+275,19106,SE,"""21 00377/2025""",2026,9,Ruim,Bom,Regular,Bom,Bom,Bom,Regular,BR-101,142.0,D,143,142,2,Pavimentada,2026-09-23,30.0,6.25,22.875,Bom,5390.0,141.3,146.5,101BSE1300,,False,3
+276,19106,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Bom,Bom,Bom,Bom,Regular,BR-101,145.0,D,146,145,2,Pavimentada,2026-09-23,27.5,6.25,21.125,Bom,5390.0,141.3,146.5,101BSE1300,,False,3
+277,19106,SE,"""21 00377/2025""",2026,9,Regular,Regular,Bom,Bom,Regular,Bom,Ruim,BR-101,147.0,D,148,147,2,Pavimentada,2026-09-23,20.0,17.5,19.25,Bom,5390.0,146.5,151.1,101BSE1305,,False,3
+278,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Bom,Regular,Ruim,BR-101,150.0,D,151,150,1,Pavimentada,2026-09-23,5.0,18.75,9.125,Bom,5390.0,146.5,151.1,101BSE1305,,False,3
+279,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Regular,Bom,Ruim,BR-101,151.0,D,152,151,1,Pavimentada,2026-09-23,5.0,17.5,8.75,Bom,5390.0,146.5,151.1,101BSE1305,,False,3
+280,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Pessimo,BR-101,148.0,D,149,148,1,Pavimentada,2026-09-23,0.0,25.0,7.5,Bom,5390.0,146.5,151.1,101BSE1305,,False,3
+281,19106,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Ruim,BR-101,146.0,D,147,146,2,Pavimentada,2026-09-23,0.0,12.5,3.75,Bom,5390.0,141.3,146.5,101BSE1300,,False,3
+282,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Ruim,BR-101,149.0,D,150,149,1,Pavimentada,2026-09-23,0.0,12.5,3.75,Bom,5390.0,146.5,151.1,101BSE1305,,False,3
+283,19101,SE,"""21 00377/2025""",2026,9,Ruim,Bom,Bom,Bom,Bom,Ruim,Ruim,BR-101,53.0,D,54,53,1,Pavimentada,2026-09-10,25.0,25.0,25.0,Bom,5253.0,49.0,54.8,101BSE1080,21 00409/2021; 21 00820/2025,True,3
+284,19100,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Bom,Ruim,Bom,Bom,Ruim,BR-101,50.0,D,51,50,2,Pavimentada,2026-09-10,15.0,27.5,18.75,Bom,5253.0,49.0,54.8,101BSE1080,,False,3
+285,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Regular,Bom,Ruim,BR-101,49.0,C,49,50,2,Pavimentada,2026-09-10,5.0,17.5,8.75,Bom,5123.0,47.8,49.0,101BSE1070,,False,3
+286,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Ruim,Bom,Regular,BR-101,48.0,C,48,49,2,Pavimentada,2026-09-10,5.0,16.25,8.375,Bom,5123.0,47.8,49.0,101BSE1070,,False,3
+287,19100,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Ruim,Bom,Regular,BR-101,48.0,D,49,48,2,Pavimentada,2026-09-10,12.5,16.25,13.625,Bom,5087.0,47.8,49.0,101BSE1070,,False,3
+288,19106,SE,"""21 00377/2025""",2026,9,Bom,Pessimo,Regular,Bom,Bom,Bom,Regular,BR-101,134.0,C,134,135,2,Pavimentada,2026-09-23,35.0,6.25,26.375,Bom,5085.0,123.7,141.3,101BSE1290,,False,3
+289,19106,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Regular,Bom,Bom,Bom,Regular,BR-101,133.0,C,133,134,2,Pavimentada,2026-09-23,32.5,6.25,24.625,Bom,5085.0,123.7,141.3,101BSE1290,,False,3
+290,19106,SE,"""21 00377/2025""",2026,9,Regular,Regular,Regular,Bom,Ruim,Bom,Regular,BR-101,136.0,C,136,137,2,Pavimentada,2026-09-23,25.0,16.25,22.375,Bom,5085.0,123.7,141.3,101BSE1290,,False,3
+291,19106,SE,"""21 00377/2025""",2026,9,Regular,Bom,Regular,Ruim,Bom,Ruim,Regular,BR-101,139.0,C,139,140,2,Pavimentada,2026-09-23,17.5,33.75,22.375,Bom,5085.0,123.7,141.3,101BSE1290,,False,3
+292,19106,SE,"""21 00377/2025""",2026,9,Regular,Regular,Regular,Bom,Bom,Bom,Ruim,BR-101,141.0,C,141,142,2,Pavimentada,2026-09-23,25.0,12.5,21.25,Bom,5085.0,123.7,141.3,101BSE1290,,False,3
+293,19106,SE,"""21 00377/2025""",2026,9,Regular,Regular,Regular,Bom,Bom,Bom,Regular,BR-101,137.0,C,137,138,2,Pavimentada,2026-09-23,25.0,6.25,19.375,Bom,5085.0,123.7,141.3,101BSE1290,,False,3
+294,19106,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Ruim,Ruim,Bom,Regular,BR-101,140.0,C,140,141,2,Pavimentada,2026-09-23,12.5,31.25,18.125,Bom,5085.0,123.7,141.3,101BSE1290,,False,3
+295,19106,SE,"""21 00377/2025""",2026,9,Regular,Bom,Regular,Bom,Bom,Bom,Regular,BR-101,138.0,C,138,139,2,Pavimentada,2026-09-23,17.5,6.25,14.125,Bom,5085.0,123.7,141.3,101BSE1290,,False,3
+296,19106,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Regular,Bom,Regular,Bom,Ruim,BR-101,147.0,C,147,148,2,Pavimentada,2026-09-23,20.0,17.5,19.25,Bom,5084.0,146.5,151.1,101BSE1305,,False,3
+297,19106,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Regular,Bom,Bom,Bom,Ruim,BR-101,146.0,C,146,147,2,Pavimentada,2026-09-23,20.0,12.5,17.75,Bom,5084.0,141.3,146.5,101BSE1300,,False,3
+298,19107,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Bom,Bom,Bom,Ruim,BR-101,149.0,C,149,150,1,Pavimentada,2026-09-23,12.5,12.5,12.5,Bom,5084.0,146.5,151.1,101BSE1305,,False,3
+299,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Bom,Bom,Pessimo,BR-101,148.0,C,148,149,1,Pavimentada,2026-09-23,5.0,25.0,11.0,Bom,5084.0,146.5,151.1,101BSE1305,,False,3
+300,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Regular,Ruim,BR-101,150.0,C,150,151,1,Pavimentada,2026-09-23,0.0,18.75,5.625,Bom,5084.0,146.5,151.1,101BSE1305,,False,3
+301,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Bom,BR-101,151.0,C,151,152,1,Pavimentada,2026-09-23,0.0,0.0,0.0,Bom,5084.0,146.5,151.1,101BSE1305,,False,3
+302,19109,SE,"""21 00377/2025""",2026,9,Bom,Pessimo,Bom,Bom,Bom,Bom,Ruim,BR-235,36.0,D,37,36,1,Pavimentada,2026-09-18,30.0,12.5,24.75,Bom,4567.0,26.3,43.8,235BSE0060,,False,3
+303,19109,SE,"""21 00377/2025""",2026,9,Bom,Pessimo,Bom,Bom,Bom,Bom,Regular,BR-235,35.0,D,36,35,1,Pavimentada,2026-09-18,30.0,6.25,22.875,Bom,4567.0,26.3,43.8,235BSE0060,,False,3
+304,19109,SE,"""21 00377/2025""",2026,9,Regular,Regular,Regular,Bom,Bom,Bom,Regular,BR-235,43.0,D,44,43,1,Pavimentada,2026-09-18,25.0,6.25,19.375,Bom,4567.0,26.3,43.8,235BSE0060,,False,3
+305,19109,SE,"""21 00377/2025""",2026,9,Regular,Regular,Bom,Bom,Regular,Bom,Ruim,BR-235,42.0,D,43,42,1,Pavimentada,2026-09-18,20.0,17.5,19.25,Bom,4567.0,26.3,43.8,235BSE0060,,False,3
+306,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Ruim,Bom,Bom,Ruim,BR-235,27.0,D,28,27,1,Pavimentada,2026-09-18,12.5,27.5,17.0,Bom,4567.0,26.3,43.8,235BSE0060,,False,3
+307,19109,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Bom,Bom,Bom,BR-235,37.0,D,38,37,1,Pavimentada,2026-09-18,12.5,0.0,8.75,Bom,4567.0,26.3,43.8,235BSE0060,,False,3
+308,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Bom,Bom,Bom,Regular,BR-235,33.0,D,34,33,1,Pavimentada,2026-09-18,7.5,6.25,7.125,Bom,4567.0,26.3,43.8,235BSE0060,,False,3
+309,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Ruim,BR-235,40.0,D,41,40,1,Pavimentada,2026-09-18,0.0,22.5,6.75,Bom,4567.0,26.3,43.8,235BSE0060,,False,3
+310,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Bom,Bom,Regular,BR-235,39.0,D,40,39,1,Pavimentada,2026-09-18,5.0,6.25,5.375,Bom,4567.0,26.3,43.8,235BSE0060,,False,3
+311,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Regular,BR-235,41.0,D,42,41,1,Pavimentada,2026-09-18,0.0,16.25,4.875,Bom,4567.0,26.3,43.8,235BSE0060,,False,3
+312,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Ruim,BR-235,28.0,D,29,28,1,Pavimentada,2026-09-18,0.0,12.5,3.75,Bom,4567.0,26.3,43.8,235BSE0060,,False,3
+313,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Ruim,BR-235,34.0,D,35,34,1,Pavimentada,2026-09-18,0.0,12.5,3.75,Bom,4567.0,26.3,43.8,235BSE0060,,False,3
+314,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Regular,BR-235,29.0,D,30,29,1,Pavimentada,2026-09-18,0.0,6.25,1.875,Bom,4567.0,26.3,43.8,235BSE0060,,False,3
+315,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Regular,BR-235,32.0,D,33,32,1,Pavimentada,2026-09-18,0.0,6.25,1.875,Bom,4567.0,26.3,43.8,235BSE0060,,False,3
+316,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Regular,BR-235,38.0,D,39,38,1,Pavimentada,2026-09-18,0.0,6.25,1.875,Bom,4567.0,26.3,43.8,235BSE0060,,False,3
+317,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Bom,BR-235,30.0,D,31,30,1,Pavimentada,2026-09-18,0.0,0.0,0.0,Bom,4567.0,26.3,43.8,235BSE0060,,False,3
+318,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Bom,BR-235,31.0,D,32,31,1,Pavimentada,2026-09-18,0.0,0.0,0.0,Bom,4567.0,26.3,43.8,235BSE0060,,False,3
+319,19109,SE,"""21 00377/2025""",2026,9,Regular,Regular,Regular,Bom,Bom,Bom,Ruim,BR-235,28.0,C,28,29,1,Pavimentada,2026-09-18,25.0,12.5,21.25,Bom,4282.0,26.3,43.8,235BSE0060,,False,3
+320,19109,SE,"""21 00377/2025""",2026,9,Ruim,Bom,Bom,Bom,Bom,Bom,Regular,BR-235,33.0,C,33,34,1,Pavimentada,2026-09-18,25.0,6.25,19.375,Bom,4282.0,26.3,43.8,235BSE0060,,False,3
+321,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Ruim,Bom,Bom,Ruim,BR-235,27.0,C,27,28,1,Pavimentada,2026-09-18,12.5,27.5,17.0,Bom,4282.0,26.3,43.8,235BSE0060,,False,3
+322,19109,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Bom,Bom,Bom,Bom,Regular,BR-235,35.0,C,35,36,1,Pavimentada,2026-09-18,15.0,6.25,12.375,Bom,4282.0,26.3,43.8,235BSE0060,,False,3
+323,19109,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Bom,Bom,Regular,BR-235,32.0,C,32,33,1,Pavimentada,2026-09-18,12.5,6.25,10.625,Bom,4282.0,26.3,43.8,235BSE0060,,False,3
+324,19109,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Bom,Bom,Regular,BR-235,43.0,C,43,44,1,Pavimentada,2026-09-18,12.5,6.25,10.625,Bom,4282.0,26.3,43.8,235BSE0060,,False,3
+325,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Regular,Bom,Ruim,BR-235,42.0,C,42,43,1,Pavimentada,2026-09-18,5.0,17.5,8.75,Bom,4282.0,26.3,43.8,235BSE0060,,False,3
+326,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Bom,Bom,Bom,Regular,BR-235,29.0,C,29,30,1,Pavimentada,2026-09-18,7.5,6.25,7.125,Bom,4282.0,26.3,43.8,235BSE0060,,False,3
+327,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Ruim,BR-235,40.0,C,40,41,1,Pavimentada,2026-09-18,0.0,22.5,6.75,Bom,4282.0,26.3,43.8,235BSE0060,,False,3
+328,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Bom,Bom,Bom,Bom,BR-235,37.0,C,37,38,1,Pavimentada,2026-09-18,7.5,0.0,5.25,Bom,4282.0,26.3,43.8,235BSE0060,,False,3
+329,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Regular,BR-235,41.0,C,41,42,1,Pavimentada,2026-09-18,0.0,16.25,4.875,Bom,4282.0,26.3,43.8,235BSE0060,,False,3
+330,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Ruim,BR-235,34.0,C,34,35,1,Pavimentada,2026-09-18,0.0,12.5,3.75,Bom,4282.0,26.3,43.8,235BSE0060,,False,3
+331,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Ruim,BR-235,36.0,C,36,37,1,Pavimentada,2026-09-18,0.0,12.5,3.75,Bom,4282.0,26.3,43.8,235BSE0060,,False,3
+332,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Regular,BR-235,38.0,C,38,39,1,Pavimentada,2026-09-18,0.0,6.25,1.875,Bom,4282.0,26.3,43.8,235BSE0060,,False,3
+333,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Regular,BR-235,39.0,C,39,40,1,Pavimentada,2026-09-18,0.0,6.25,1.875,Bom,4282.0,26.3,43.8,235BSE0060,,False,3
+334,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Bom,BR-235,30.0,C,30,31,1,Pavimentada,2026-09-18,0.0,0.0,0.0,Bom,4282.0,26.3,43.8,235BSE0060,,False,3
+335,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Bom,BR-235,31.0,C,31,32,1,Pavimentada,2026-09-18,0.0,0.0,0.0,Bom,4282.0,26.3,43.8,235BSE0060,,False,3
+336,19109,SE,"""21 00377/2025""",2026,9,Regular,Regular,Regular,Ruim,Ruim,Bom,Ruim,BR-235,22.0,D,23,22,1,Pavimentada,2026-09-18,25.0,37.5,28.75,Bom,4279.0,8.3,26.3,235BSE0050,,False,3
+337,19109,SE,"""21 00377/2025""",2026,9,Regular,Regular,Regular,Bom,Ruim,Ruim,Ruim,BR-235,11.0,D,12,11,1,Pavimentada,2026-09-18,25.0,35.0,28.0,Bom,4279.0,8.3,26.3,235BSE0050,,False,3
+338,19109,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Regular,Bom,Bom,Bom,Ruim,BR-235,19.0,D,20,19,1,Pavimentada,2026-09-18,32.5,12.5,26.5,Bom,4279.0,8.3,26.3,235BSE0050,,False,3
+339,19109,SE,"""21 00377/2025""",2026,9,Ruim,Regular,Regular,Bom,Bom,Bom,Bom,BR-235,25.0,D,26,25,1,Pavimentada,2026-09-18,37.5,0.0,26.25,Bom,4279.0,8.3,26.3,235BSE0050,,False,3
+340,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Ruim,Ruim,Bom,Ruim,BR-235,12.0,D,13,12,1,Pavimentada,2026-09-18,12.5,37.5,20.0,Bom,4279.0,8.3,26.3,235BSE0050,,False,3
+341,19109,SE,"""21 00377/2025""",2026,9,Regular,Bom,Regular,Bom,Ruim,Bom,Ruim,BR-235,16.0,D,17,16,1,Pavimentada,2026-09-18,17.5,22.5,19.0,Bom,4279.0,8.3,26.3,235BSE0050,,False,3
+342,19109,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Ruim,Bom,Bom,Ruim,BR-235,21.0,D,22,21,1,Pavimentada,2026-09-18,12.5,27.5,17.0,Bom,4279.0,8.3,26.3,235BSE0050,,False,3
+343,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Ruim,Ruim,Bom,Ruim,BR-235,18.0,D,19,18,1,Pavimentada,2026-09-18,5.0,37.5,14.75,Bom,4279.0,8.3,26.3,235BSE0050,,False,3
+344,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Ruim,Bom,Bom,Ruim,BR-235,20.0,D,21,20,1,Pavimentada,2026-09-18,5.0,27.5,11.75,Bom,4279.0,8.3,26.3,235BSE0050,,False,3
+345,19109,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Bom,Bom,Regular,BR-235,9.0,D,10,9,1,Pavimentada,2026-09-18,12.5,6.25,10.625,Bom,4279.0,8.3,26.3,235BSE0050,,False,3
+346,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Ruim,Bom,Regular,BR-235,10.0,D,11,10,1,Pavimentada,2026-09-18,0.0,31.25,9.375,Bom,4279.0,8.3,26.3,235BSE0050,,False,3
+347,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Bom,Bom,Bom,Ruim,BR-235,26.0,D,27,26,1,Pavimentada,2026-09-18,7.5,12.5,9.0,Bom,4279.0,8.3,26.3,235BSE0050,,False,3
+348,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Bom,Bom,Bom,Bom,BR-235,13.0,D,14,13,1,Pavimentada,2026-09-18,12.5,0.0,8.75,Bom,4279.0,8.3,26.3,235BSE0050,,False,3
+349,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Ruim,BR-235,15.0,D,16,15,1,Pavimentada,2026-09-18,0.0,22.5,6.75,Bom,4279.0,8.3,26.3,235BSE0050,,False,3
+350,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Bom,Bom,Regular,BR-235,14.0,D,15,14,1,Pavimentada,2026-09-18,5.0,6.25,5.375,Bom,4279.0,8.3,26.3,235BSE0050,,False,3
+351,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Bom,Bom,Regular,BR-235,17.0,D,18,17,1,Pavimentada,2026-09-18,5.0,6.25,5.375,Bom,4279.0,8.3,26.3,235BSE0050,,False,3
+352,19109,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Regular,Bom,Bom,Bom,Ruim,BR-235,26.0,C,26,27,1,Pavimentada,2026-09-18,32.5,12.5,26.5,Bom,4227.0,8.3,26.3,235BSE0050,,False,3
+353,19109,SE,"""21 00377/2025""",2026,9,Regular,Regular,Bom,Ruim,Ruim,Bom,Ruim,BR-235,24.0,C,24,25,1,Pavimentada,2026-09-18,20.0,37.5,25.25,Bom,4227.0,8.3,26.3,235BSE0050,,False,3
+354,19109,SE,"""21 00377/2025""",2026,9,Regular,Bom,Regular,Bom,Ruim,Bom,Ruim,BR-235,15.0,C,15,16,1,Pavimentada,2026-09-18,17.5,22.5,19.0,Bom,4227.0,8.3,26.3,235BSE0050,,False,3
+355,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Ruim,Ruim,Bom,Ruim,BR-235,12.0,C,12,13,1,Pavimentada,2026-09-18,5.0,37.5,14.75,Bom,4227.0,8.3,26.3,235BSE0050,,False,3
+356,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Ruim,Bom,Bom,Ruim,BR-235,21.0,C,21,22,1,Pavimentada,2026-09-18,7.5,27.5,13.5,Bom,4227.0,8.3,26.3,235BSE0050,,False,3
+357,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Ruim,Bom,Ruim,BR-235,18.0,C,18,19,1,Pavimentada,2026-09-18,0.0,37.5,11.25,Bom,4227.0,8.3,26.3,235BSE0050,,False,3
+358,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Ruim,Bom,Ruim,BR-235,22.0,C,22,23,1,Pavimentada,2026-09-18,0.0,37.5,11.25,Bom,4227.0,8.3,26.3,235BSE0050,,False,3
+359,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Ruim,Ruim,BR-235,11.0,C,11,12,1,Pavimentada,2026-09-18,0.0,35.0,10.5,Bom,4227.0,8.3,26.3,235BSE0050,,False,3
+360,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Ruim,Bom,Ruim,BR-235,16.0,C,16,17,1,Pavimentada,2026-09-18,5.0,22.5,10.25,Bom,4227.0,8.3,26.3,235BSE0050,,False,3
+361,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Ruim,Bom,Ruim,BR-235,23.0,C,23,24,1,Pavimentada,2026-09-18,5.0,22.5,10.25,Bom,4227.0,8.3,26.3,235BSE0050,,False,3
+362,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Ruim,Bom,Regular,BR-235,10.0,C,10,11,1,Pavimentada,2026-09-18,0.0,31.25,9.375,Bom,4227.0,8.3,26.3,235BSE0050,,False,3
+363,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Bom,Bom,Bom,Bom,BR-235,13.0,C,13,14,1,Pavimentada,2026-09-18,12.5,0.0,8.75,Bom,4227.0,8.3,26.3,235BSE0050,,False,3
+364,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Bom,Bom,Ruim,BR-235,20.0,C,20,21,1,Pavimentada,2026-09-18,0.0,27.5,8.25,Bom,4227.0,8.3,26.3,235BSE0050,,False,3
+365,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Ruim,BR-235,19.0,C,19,20,1,Pavimentada,2026-09-18,0.0,12.5,3.75,Bom,4227.0,8.3,26.3,235BSE0050,,False,3
+366,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Regular,BR-235,9.0,C,9,10,1,Pavimentada,2026-09-18,0.0,6.25,1.875,Bom,4227.0,8.3,26.3,235BSE0050,,False,3
+367,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Regular,BR-235,14.0,C,14,15,1,Pavimentada,2026-09-18,0.0,6.25,1.875,Bom,4227.0,8.3,26.3,235BSE0050,,False,3
+368,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Regular,BR-235,17.0,C,17,18,1,Pavimentada,2026-09-18,0.0,6.25,1.875,Bom,4227.0,8.3,26.3,235BSE0050,,False,3
+369,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Bom,BR-235,25.0,C,25,26,1,Pavimentada,2026-09-18,0.0,0.0,0.0,Bom,4227.0,8.3,26.3,235BSE0050,,False,3
+370,19109,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Regular,Bom,Bom,Bom,Ruim,BR-235,52.0,C,52,53,1,Pavimentada,2026-09-18,20.0,12.5,17.75,Bom,4217.0,51.7,52.9,235BSE0070,,False,3
+371,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Ruim,Bom,Bom,Ruim,BR-235,59.0,D,60,59,1,Pavimentada,2026-09-18,12.5,27.5,17.0,Bom,3966.0,52.9,63.7,235BSE0090,,False,3
+372,19109,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Bom,Ruim,Bom,Bom,Regular,BR-235,58.0,D,59,58,1,Pavimentada,2026-09-18,15.0,21.25,16.875,Bom,3966.0,52.9,63.7,235BSE0090,,False,3
+373,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Ruim,Bom,Bom,Ruim,BR-235,56.0,D,57,56,1,Pavimentada,2026-09-18,7.5,27.5,13.5,Bom,3966.0,52.9,63.7,235BSE0090,,False,3
+374,19109,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Bom,Bom,Ruim,BR-235,54.0,D,55,54,1,Pavimentada,2026-09-18,12.5,12.5,12.5,Bom,3966.0,52.9,63.7,235BSE0090,,False,3
+375,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Ruim,Bom,Bom,Regular,BR-235,57.0,D,58,57,1,Pavimentada,2026-09-18,7.5,21.25,11.625,Bom,3966.0,52.9,63.7,235BSE0090,,False,3
+376,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Bom,Ruim,Bom,Regular,BR-235,55.0,D,56,55,1,Pavimentada,2026-09-18,7.5,16.25,10.125,Bom,3966.0,52.9,63.7,235BSE0090,,False,3
+377,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Bom,Bom,Bom,Ruim,BR-235,53.0,D,54,53,1,Pavimentada,2026-09-18,7.5,12.5,9.0,Bom,3966.0,52.9,63.7,235BSE0090,,False,3
+378,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Bom,Bom,Bom,Bom,BR-235,61.0,D,62,61,1,Pavimentada,2026-09-18,12.5,0.0,8.75,Bom,3966.0,52.9,63.7,235BSE0090,,False,3
+379,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Bom,Regular,Bom,Regular,BR-235,63.0,D,64,63,1,Pavimentada,2026-09-18,7.5,11.25,8.625,Bom,3966.0,52.9,63.7,235BSE0090,,False,3
+380,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Bom,Bom,Bom,Bom,BR-235,62.0,D,63,62,1,Pavimentada,2026-09-18,7.5,0.0,5.25,Bom,3966.0,52.9,63.7,235BSE0090,,False,3
+381,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Ruim,BR-235,60.0,D,61,60,1,Pavimentada,2026-09-18,0.0,12.5,3.75,Bom,3966.0,52.9,63.7,235BSE0090,,False,3
+382,19100,SE,"""21 00377/2025""",2026,9,Bom,Pessimo,Regular,Bom,Bom,Bom,Regular,BR-101,45.0,C,45,46,2,Pavimentada,2026-09-10,35.0,6.25,26.375,Bom,3824.0,43.0,47.8,101BSE1050,,False,3
+383,19100,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Regular,Bom,Bom,Bom,Ruim,BR-101,42.0,C,42,43,2,Pavimentada,2026-09-10,20.0,12.5,17.75,Bom,3824.0,34.3,43.0,101BSE1040,,False,3
+384,19100,SE,"""21 00377/2025""",2026,9,Regular,Bom,Regular,Bom,Regular,Bom,Ruim,BR-101,41.0,C,41,42,2,Pavimentada,2026-09-10,17.5,17.5,17.5,Bom,3824.0,34.3,43.0,101BSE1040,,False,3
+385,19100,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Regular,Bom,Regular,Bom,Regular,BR-101,46.0,C,46,47,2,Pavimentada,2026-09-10,20.0,11.25,17.375,Bom,3824.0,43.0,47.8,101BSE1050,,False,3
+386,19100,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Regular,Bom,Regular,Bom,Regular,BR-101,47.0,C,47,48,2,Pavimentada,2026-09-10,20.0,11.25,17.375,Bom,3824.0,43.0,47.8,101BSE1050,,False,3
+387,19100,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Bom,Bom,Bom,Bom,Ruim,BR-101,35.0,C,35,36,2,Pavimentada,2026-09-10,15.0,12.5,14.25,Bom,3824.0,34.3,43.0,101BSE1040,,False,3
+388,19100,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Bom,Regular,Bom,Ruim,BR-101,44.0,C,44,45,2,Pavimentada,2026-09-10,12.5,17.5,14.0,Bom,3824.0,43.0,47.8,101BSE1050,,False,3
+389,19100,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Bom,Bom,Bom,Ruim,BR-101,39.0,C,39,40,2,Pavimentada,2026-09-10,12.5,12.5,12.5,Bom,3824.0,34.3,43.0,101BSE1040,,False,3
+390,19100,SE,"""21 00377/2025""",2026,9,Regular,Bom,Regular,Bom,Bom,Bom,Bom,BR-101,43.0,C,43,44,2,Pavimentada,2026-09-10,17.5,0.0,12.25,Bom,3824.0,43.0,47.8,101BSE1050,,False,3
+391,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Ruim,BR-101,36.0,C,36,37,2,Pavimentada,2026-09-10,0.0,12.5,3.75,Bom,3824.0,34.3,43.0,101BSE1040,,False,3
+392,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Ruim,BR-101,38.0,C,38,39,2,Pavimentada,2026-09-10,0.0,12.5,3.75,Bom,3824.0,34.3,43.0,101BSE1040,,False,3
+393,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Regular,BR-101,37.0,C,37,38,2,Pavimentada,2026-09-10,0.0,6.25,1.875,Bom,3824.0,34.3,43.0,101BSE1040,,False,3
+394,19109,SE,"""21 00377/2025""",2026,9,Ruim,Bom,Regular,Bom,Bom,Bom,Ruim,BR-235,53.0,C,53,54,1,Pavimentada,2026-09-18,30.0,12.5,24.75,Bom,3582.0,52.9,63.7,235BSE0090,,False,3
+395,19109,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Regular,Bom,Bom,Bom,Bom,BR-235,61.0,C,61,62,1,Pavimentada,2026-09-18,32.5,0.0,22.75,Bom,3582.0,52.9,63.7,235BSE0090,,False,3
+396,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Ruim,Bom,Bom,Ruim,BR-235,56.0,C,56,57,1,Pavimentada,2026-09-18,7.5,27.5,13.5,Bom,3582.0,52.9,63.7,235BSE0090,,False,3
+397,19109,SE,"""21 00377/2025""",2026,9,Regular,Bom,Regular,Bom,Bom,Bom,Bom,BR-235,62.0,C,62,63,1,Pavimentada,2026-09-18,17.5,0.0,12.25,Bom,3582.0,52.9,63.7,235BSE0090,,False,3
+398,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Ruim,Bom,Bom,Regular,BR-235,57.0,C,57,58,1,Pavimentada,2026-09-18,5.0,21.25,9.875,Bom,3582.0,52.9,63.7,235BSE0090,,False,3
+399,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Bom,Bom,Ruim,BR-235,59.0,C,59,60,1,Pavimentada,2026-09-18,0.0,27.5,8.25,Bom,3582.0,52.9,63.7,235BSE0090,,False,3
+400,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Bom,Bom,Ruim,BR-235,54.0,C,54,55,1,Pavimentada,2026-09-18,5.0,12.5,7.25,Bom,3582.0,52.9,63.7,235BSE0090,,False,3
+401,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Regular,Bom,Regular,BR-235,63.0,C,63,64,1,Pavimentada,2026-09-18,5.0,11.25,6.875,Bom,3582.0,52.9,63.7,235BSE0090,,False,3
+402,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Regular,BR-235,55.0,C,55,56,1,Pavimentada,2026-09-18,0.0,16.25,4.875,Bom,3582.0,52.9,63.7,235BSE0090,,False,3
+403,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Ruim,BR-235,60.0,C,60,61,1,Pavimentada,2026-09-18,0.0,12.5,3.75,Bom,3582.0,52.9,63.7,235BSE0090,,False,3
+404,19100,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Regular,Bom,Bom,Bom,Ruim,BR-101,38.0,D,39,38,2,Pavimentada,2026-09-10,32.5,12.5,26.5,Bom,3392.0,34.3,43.0,101BSE1040,,False,3
+405,19100,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Bom,Bom,Regular,Bom,Ruim,BR-101,44.0,D,45,44,2,Pavimentada,2026-09-10,27.5,17.5,24.5,Bom,3392.0,43.0,47.8,101BSE1050,,False,3
+406,19100,SE,"""21 00377/2025""",2026,9,Bom,Pessimo,Bom,Bom,Bom,Bom,Regular,BR-101,37.0,D,38,37,2,Pavimentada,2026-09-10,30.0,6.25,22.875,Bom,3392.0,34.3,43.0,101BSE1040,,False,3
+407,19100,SE,"""21 00377/2025""",2026,9,Regular,Regular,Regular,Bom,Bom,Bom,Bom,BR-101,43.0,D,44,43,2,Pavimentada,2026-09-10,25.0,0.0,17.5,Bom,3392.0,43.0,47.8,101BSE1050,,False,3
+408,19100,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Bom,Bom,Bom,Bom,Ruim,BR-101,36.0,D,37,36,2,Pavimentada,2026-09-10,15.0,12.5,14.25,Bom,3392.0,34.3,43.0,101BSE1040,,False,3
+409,19100,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Ruim,Bom,Bom,Ruim,BR-101,40.0,D,41,40,2,Pavimentada,2026-09-10,7.5,27.5,13.5,Bom,3392.0,34.3,43.0,101BSE1040,,False,3
+410,19100,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Bom,Bom,Bom,Bom,Regular,BR-101,45.0,D,46,45,2,Pavimentada,2026-09-10,15.0,6.25,12.375,Bom,3392.0,43.0,47.8,101BSE1050,,False,3
+411,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Pessimo,BR-101,24.0,C,24,25,2,Pavimentada,2026-09-10,0.0,25.0,7.5,Bom,2895.0,23.1,24.1,101BSE0990,,False,3
+412,19100,SE,"""21 00377/2025""",2026,9,Regular,Regular,Regular,Bom,Bom,Bom,Pessimo,BR-101,24.0,D,25,24,2,Pavimentada,2026-09-10,25.0,25.0,25.0,Bom,2772.0,23.1,24.1,101BSE0990,,False,3
+413,19100,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Regular,Bom,Regular,Bom,Ruim,BR-101,32.0,C,32,33,2,Pavimentada,2026-09-10,32.5,17.5,28.0,Bom,2771.0,24.1,34.3,101BSE1030,,False,3
+414,19100,SE,"""21 00377/2025""",2026,9,Regular,Regular,Bom,Ruim,Bom,Regular,Bom,BR-101,31.0,C,31,32,2,Pavimentada,2026-09-10,20.0,21.25,20.375,Bom,2771.0,24.1,34.3,101BSE1030,,False,3
+415,19100,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Regular,Regular,Ruim,BR-101,26.0,C,26,27,2,Pavimentada,2026-09-10,12.5,23.75,15.875,Bom,2771.0,24.1,34.3,101BSE1030,,False,3
+416,19100,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Bom,Regular,Regular,Ruim,BR-101,27.0,C,27,28,2,Pavimentada,2026-09-10,12.5,23.75,15.875,Bom,2771.0,24.1,34.3,101BSE1030,,False,3
+417,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Bom,Bom,Ruim,BR-101,25.0,C,25,26,2,Pavimentada,2026-09-10,5.0,12.5,7.25,Bom,2771.0,24.1,34.3,101BSE1030,,False,3
+418,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Bom,Bom,Ruim,BR-101,30.0,C,30,31,2,Pavimentada,2026-09-10,5.0,12.5,7.25,Bom,2771.0,24.1,34.3,101BSE1030,,False,3
+419,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Regular,BR-101,28.0,C,28,29,2,Pavimentada,2026-09-10,0.0,6.25,1.875,Bom,2771.0,24.1,34.3,101BSE1030,,False,3
+420,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Regular,BR-101,29.0,C,29,30,2,Pavimentada,2026-09-10,0.0,6.25,1.875,Bom,2771.0,24.1,34.3,101BSE1030,,False,3
+421,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Regular,BR-101,34.0,C,34,35,2,Pavimentada,2026-09-10,0.0,6.25,1.875,Bom,2771.0,24.1,34.3,101BSE1030,,False,3
+422,19100,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Bom,Bom,Bom,Ruim,BR-101,1.0,C,1,2,2,Pavimentada,2026-09-10,7.5,12.5,9.0,Bom,2763.0,0.9,1.2,101BSE0920,,False,3
+423,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Bom,Bom,Regular,BR-101,0.0,C,0,1,2,Pavimentada,2026-09-10,5.0,6.25,5.375,Bom,2763.0,0.0,0.9,101BSE0910,,False,3
+424,19100,SE,"""21 00377/2025""",2026,9,Regular,Regular,Bom,Bom,Regular,Bom,Ruim,BR-101,32.0,D,33,32,2,Pavimentada,2026-09-10,20.0,17.5,19.25,Bom,2758.0,24.1,34.3,101BSE1030,,False,3
+425,19100,SE,"""21 00377/2025""",2026,9,Regular,Regular,Bom,Bom,Bom,Bom,Ruim,BR-101,30.0,D,31,30,2,Pavimentada,2026-09-10,20.0,12.5,17.75,Bom,2758.0,24.1,34.3,101BSE1030,,False,3
+426,19100,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Regular,Regular,Ruim,BR-101,27.0,D,28,27,2,Pavimentada,2026-09-10,12.5,23.75,15.875,Bom,2758.0,24.1,34.3,101BSE1030,,False,3
+427,19100,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Ruim,Bom,Regular,Bom,BR-101,31.0,D,32,31,2,Pavimentada,2026-09-10,7.5,21.25,11.625,Bom,2758.0,24.1,34.3,101BSE1030,,False,3
+428,19100,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Bom,Bom,Regular,BR-101,28.0,D,29,28,2,Pavimentada,2026-09-10,12.5,6.25,10.625,Bom,2758.0,24.1,34.3,101BSE1030,,False,3
+429,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Regular,Regular,Ruim,BR-101,26.0,D,27,26,2,Pavimentada,2026-09-10,0.0,23.75,7.125,Bom,2758.0,24.1,34.3,101BSE1030,,False,3
+430,19100,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Bom,Bom,Bom,Regular,BR-101,29.0,D,30,29,2,Pavimentada,2026-09-10,7.5,6.25,7.125,Bom,2758.0,24.1,34.3,101BSE1030,,False,3
+431,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Bom,Bom,Pessimo,BR-101,153.0,C,153,154,1,Pavimentada,2026-09-23,5.0,25.0,11.0,Bom,2723.0,151.1,153.9,101BSE1310,,False,3
+432,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Bom,Bom,Ruim,BR-101,152.0,C,152,153,1,Pavimentada,2026-09-23,5.0,12.5,7.25,Bom,2723.0,151.1,153.9,101BSE1310,,False,3
+433,19107,SE,"""21 00377/2025""",2026,9,Regular,Regular,Bom,Bom,Bom,Bom,Pessimo,BR-101,153.0,D,154,153,1,Pavimentada,2026-09-23,20.0,25.0,21.5,Bom,2667.0,151.1,153.9,101BSE1310,,False,3
+434,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Ruim,BR-101,152.0,D,153,152,1,Pavimentada,2026-09-23,0.0,12.5,3.75,Bom,2667.0,151.1,153.9,101BSE1310,,False,3
+435,19100,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Bom,Bom,Regular,BR-101,0.0,D,1,0,2,Pavimentada,2026-09-10,12.5,6.25,10.625,Bom,2658.0,0.0,0.9,101BSE0910,,False,3
+436,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Ruim,BR-101,1.0,D,2,1,2,Pavimentada,2026-09-10,0.0,12.5,3.75,Bom,2658.0,0.9,1.2,101BSE0920,,False,3
+437,19107,SE,"""21 00377/2025""",2026,9,Regular,Bom,Regular,Bom,Ruim,Regular,Ruim,BR-101,183.0,C,183,184,1,Pavimentada,2026-09-23,17.5,28.75,20.875,Bom,2473.0,174.5,183.2,101BSE1350,,False,3
+438,19107,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Ruim,Ruim,Bom,Bom,BR-101,178.0,C,178,179,1,Pavimentada,2026-09-23,12.5,25.0,16.25,Bom,2473.0,174.5,183.2,101BSE1350,,False,3
+439,19107,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Ruim,Bom,Regular,BR-101,180.0,C,180,181,1,Pavimentada,2026-09-23,12.5,16.25,13.625,Bom,2473.0,174.5,183.2,101BSE1350,,False,3
+440,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Ruim,Bom,Ruim,BR-101,182.0,C,182,183,1,Pavimentada,2026-09-23,5.0,22.5,10.25,Bom,2473.0,174.5,183.2,101BSE1350,,False,3
+441,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Ruim,Bom,Regular,BR-101,179.0,C,179,180,1,Pavimentada,2026-09-23,0.0,31.25,9.375,Bom,2473.0,174.5,183.2,101BSE1350,,False,3
+442,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Regular,Bom,Regular,BR-101,181.0,C,181,182,1,Pavimentada,2026-09-23,5.0,11.25,6.875,Bom,2473.0,174.5,183.2,101BSE1350,,False,3
+443,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Regular,BR-101,175.0,C,175,176,1,Pavimentada,2026-09-23,0.0,16.25,4.875,Bom,2473.0,174.5,183.2,101BSE1350,,False,3
+444,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Regular,BR-101,176.0,C,176,177,1,Pavimentada,2026-09-23,0.0,16.25,4.875,Bom,2473.0,174.5,183.2,101BSE1350,,False,3
+445,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Bom,BR-101,177.0,C,177,178,1,Pavimentada,2026-09-23,0.0,10.0,3.0,Bom,2473.0,174.5,183.2,101BSE1350,,False,3
+446,19100,SE,"""21 00377/2025""",2026,9,Ruim,Bom,Regular,Bom,Bom,Bom,Ruim,BR-101,20.0,D,21,20,2,Pavimentada,2026-09-10,30.0,12.5,24.75,Bom,2432.0,18.4,23.1,101BSE0980,,False,3
+447,19100,SE,"""21 00377/2025""",2026,9,Regular,Bom,Regular,Bom,Bom,Regular,Ruim,BR-101,21.0,D,22,21,2,Pavimentada,2026-09-10,17.5,18.75,17.875,Bom,2432.0,18.4,23.1,101BSE0980,,False,3
+448,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Bom,Bom,Ruim,BR-101,22.0,D,23,22,2,Pavimentada,2026-09-10,5.0,12.5,7.25,Bom,2432.0,18.4,23.1,101BSE0980,,False,3
+449,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Regular,BR-101,19.0,D,20,19,2,Pavimentada,2026-09-10,0.0,16.25,4.875,Bom,2432.0,18.4,23.1,101BSE0980,,False,3
+450,19100,SE,"""21 00377/2025""",2026,9,Ruim,Regular,Regular,Bom,Bom,Bom,Bom,BR-101,10.0,D,11,10,2,Pavimentada,2026-09-10,37.5,0.0,26.25,Bom,2389.0,8.6,13.2,101BSE0970,,False,3
+451,19100,SE,"""21 00377/2025""",2026,9,Ruim,Regular,Regular,Bom,Bom,Bom,Bom,BR-101,11.0,D,12,11,2,Pavimentada,2026-09-10,37.5,0.0,26.25,Bom,2389.0,8.6,13.2,101BSE0970,,False,3
+452,19100,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Bom,Ruim,Bom,Ruim,BR-101,13.0,D,14,13,2,Pavimentada,2026-09-10,7.5,22.5,12.0,Bom,2389.0,8.6,13.2,101BSE0970,,False,3
+453,19100,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Bom,Bom,Bom,Regular,BR-101,18.0,D,19,18,2,Pavimentada,2026-09-10,12.5,6.25,10.625,Bom,2389.0,13.2,18.4,101BSE0975,,False,3
+454,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Bom,Bom,Regular,BR-101,15.0,D,16,15,2,Pavimentada,2026-09-10,0.0,21.25,6.375,Bom,2389.0,13.2,18.4,101BSE0975,,False,3
+455,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Bom,Bom,Bom,BR-101,16.0,D,17,16,2,Pavimentada,2026-09-10,5.0,0.0,3.5,Bom,2389.0,13.2,18.4,101BSE0975,,False,3
+456,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Bom,BR-101,17.0,D,18,17,2,Pavimentada,2026-09-10,0.0,0.0,0.0,Bom,2389.0,13.2,18.4,101BSE0975,,False,3
+457,19100,SE,"""21 00377/2025""",2026,9,Regular,Regular,Regular,Bom,Bom,Bom,Ruim,BR-101,20.0,C,20,21,2,Pavimentada,2026-09-10,25.0,12.5,21.25,Bom,2385.0,18.4,23.1,101BSE0980,,False,3
+458,19100,SE,"""21 00377/2025""",2026,9,Regular,Regular,Bom,Bom,Ruim,Bom,Regular,BR-101,19.0,C,19,20,2,Pavimentada,2026-09-10,20.0,16.25,18.875,Bom,2385.0,18.4,23.1,101BSE0980,,False,3
+459,19100,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Bom,Bom,Regular,Ruim,BR-101,21.0,C,21,22,2,Pavimentada,2026-09-10,7.5,18.75,10.875,Bom,2385.0,18.4,23.1,101BSE0980,,False,3
+460,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Pessimo,BR-101,23.0,C,23,24,2,Pavimentada,2026-09-10,0.0,25.0,7.5,Bom,2385.0,18.4,23.1,101BSE0980,,False,3
+461,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Ruim,BR-101,22.0,C,22,23,2,Pavimentada,2026-09-10,0.0,12.5,3.75,Bom,2385.0,18.4,23.1,101BSE0980,,False,3
+462,19100,SE,"""21 00377/2025""",2026,9,Regular,Bom,Regular,Bom,Ruim,Bom,Ruim,BR-101,2.0,D,3,2,2,Pavimentada,2026-09-10,17.5,22.5,19.0,Bom,2377.0,1.2,3.2,101BSE0930,,False,3
+463,19100,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Bom,Bom,Ruim,BR-101,4.0,D,5,4,2,Pavimentada,2026-09-10,12.5,12.5,12.5,Bom,2377.0,3.2,8.6,101BSE0950,,False,3
+464,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Ruim,Bom,Regular,BR-101,5.0,D,6,5,2,Pavimentada,2026-09-10,5.0,16.25,8.375,Bom,2377.0,3.2,8.6,101BSE0950,,False,3
+465,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Ruim,Bom,Bom,BR-101,6.0,D,7,6,2,Pavimentada,2026-09-10,5.0,10.0,6.5,Bom,2377.0,3.2,8.6,101BSE0950,,False,3
+466,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Ruim,BR-101,7.0,D,8,7,2,Pavimentada,2026-09-10,0.0,12.5,3.75,Bom,2377.0,3.2,8.6,101BSE0950,,False,3
+467,19107,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Bom,Ruim,Ruim,Bom,Regular,BR-101,193.0,C,193,194,1,Pavimentada,2026-09-23,27.5,31.25,28.625,Bom,2358.0,183.2,199.7,101BSE1370,21 00087/2026,True,3
+468,19107,SE,"""21 00377/2025""",2026,9,Regular,Regular,Regular,Ruim,Ruim,Bom,Regular,BR-101,187.0,C,187,188,1,Pavimentada,2026-09-23,25.0,31.25,26.875,Bom,2358.0,183.2,199.7,101BSE1370,,False,3
+469,19107,SE,"""21 00377/2025""",2026,9,Regular,Regular,Regular,Ruim,Regular,Bom,Regular,BR-101,197.0,C,197,198,1,Pavimentada,2026-09-23,25.0,26.25,25.375,Bom,2358.0,183.2,199.7,101BSE1370,21 00087/2026,True,3
+470,19107,SE,"""21 00377/2025""",2026,9,Regular,Regular,Bom,Ruim,Ruim,Bom,Regular,BR-101,186.0,C,186,187,1,Pavimentada,2026-09-23,20.0,31.25,23.375,Bom,2358.0,183.2,199.7,101BSE1370,,False,3
+471,19107,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Ruim,Ruim,Bom,Regular,BR-101,189.0,C,189,190,1,Pavimentada,2026-09-23,12.5,31.25,18.125,Bom,2358.0,183.2,199.7,101BSE1370,21 00087/2026,True,3
+472,19107,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Regular,Regular,Regular,BR-101,188.0,C,188,189,1,Pavimentada,2026-09-23,12.5,17.5,14.0,Bom,2358.0,183.2,199.7,101BSE1370,,False,3
+473,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Pessimo,Ruim,BR-101,198.0,C,198,199,1,Pavimentada,2026-09-23,0.0,37.5,11.25,Bom,2358.0,183.2,199.7,101BSE1370,21 00087/2026,True,3
+474,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Ruim,Bom,Regular,BR-101,192.0,C,192,193,1,Pavimentada,2026-09-23,0.0,31.25,9.375,Bom,2358.0,183.2,199.7,101BSE1370,21 00087/2026,True,3
+475,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Bom,Bom,Regular,BR-101,185.0,C,185,186,1,Pavimentada,2026-09-23,5.0,6.25,5.375,Bom,2358.0,183.2,199.7,101BSE1370,,False,3
+476,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Regular,Bom,Regular,BR-101,199.0,C,199,200,1,Pavimentada,2026-09-23,0.0,11.25,3.375,Bom,2358.0,183.2,199.7,101BSE1370,21 00087/2026,True,3
+477,19100,SE,"""21 00377/2025""",2026,9,Regular,Regular,Regular,Bom,Bom,Bom,Ruim,BR-101,12.0,C,12,13,2,Pavimentada,2026-09-10,25.0,12.5,21.25,Bom,2338.0,8.6,13.2,101BSE0970,,False,3
+478,19100,SE,"""21 00377/2025""",2026,9,Regular,Regular,Regular,Bom,Bom,Bom,Bom,BR-101,10.0,C,10,11,2,Pavimentada,2026-09-10,25.0,0.0,17.5,Bom,2338.0,8.6,13.2,101BSE0970,,False,3
+479,19100,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Bom,Ruim,Bom,Ruim,BR-101,13.0,C,13,14,2,Pavimentada,2026-09-10,12.5,22.5,15.5,Bom,2338.0,8.6,13.2,101BSE0970,,False,3
+480,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Ruim,Bom,Bom,Ruim,BR-101,14.0,C,14,15,2,Pavimentada,2026-09-10,5.0,27.5,11.75,Bom,2338.0,13.2,18.4,101BSE0975,,False,3
+481,19100,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Bom,Bom,Regular,BR-101,9.0,C,9,10,2,Pavimentada,2026-09-10,12.5,6.25,10.625,Bom,2338.0,8.6,13.2,101BSE0970,,False,3
+482,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Ruim,Bom,Bom,Regular,BR-101,15.0,C,15,16,2,Pavimentada,2026-09-10,5.0,21.25,9.875,Bom,2338.0,13.2,18.4,101BSE0975,,False,3
+483,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Bom,Bom,Bom,BR-101,11.0,C,11,12,2,Pavimentada,2026-09-10,5.0,0.0,3.5,Bom,2338.0,8.6,13.2,101BSE0970,,False,3
+484,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Bom,Bom,Bom,BR-101,16.0,C,16,17,2,Pavimentada,2026-09-10,5.0,0.0,3.5,Bom,2338.0,13.2,18.4,101BSE0975,,False,3
+485,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Regular,BR-101,18.0,C,18,19,2,Pavimentada,2026-09-10,0.0,6.25,1.875,Bom,2338.0,13.2,18.4,101BSE0975,,False,3
+486,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Bom,BR-101,17.0,C,17,18,2,Pavimentada,2026-09-10,0.0,0.0,0.0,Bom,2338.0,13.2,18.4,101BSE0975,,False,3
+487,19100,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Bom,Ruim,Bom,Ruim,BR-101,3.0,C,3,4,2,Pavimentada,2026-09-10,7.5,22.5,12.0,Bom,2331.0,1.2,3.2,101BSE0930,,False,3
+488,19100,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Bom,Bom,Bom,Ruim,BR-101,4.0,C,4,5,2,Pavimentada,2026-09-10,7.5,12.5,9.0,Bom,2331.0,3.2,8.6,101BSE0950,,False,3
+489,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Ruim,Bom,Regular,BR-101,5.0,C,5,6,2,Pavimentada,2026-09-10,5.0,16.25,8.375,Bom,2331.0,3.2,8.6,101BSE0950,,False,3
+490,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Bom,Bom,Ruim,BR-101,7.0,C,7,8,2,Pavimentada,2026-09-10,5.0,12.5,7.25,Bom,2331.0,3.2,8.6,101BSE0950,,False,3
+491,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Ruim,BR-101,2.0,C,2,3,2,Pavimentada,2026-09-10,0.0,22.5,6.75,Bom,2331.0,1.2,3.2,101BSE0930,,False,3
+492,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Bom,Bom,Bom,BR-101,8.0,C,8,9,2,Pavimentada,2026-09-10,0.0,15.0,4.5,Bom,2331.0,3.2,8.6,101BSE0950,,False,3
+493,19100,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Bom,BR-101,6.0,C,6,7,2,Pavimentada,2026-09-10,0.0,10.0,3.0,Bom,2331.0,3.2,8.6,101BSE0950,,False,3
+494,19107,SE,"""21 00377/2025""",2026,9,Regular,Regular,Regular,Ruim,Ruim,Bom,Ruim,BR-101,157.0,C,157,158,1,Pavimentada,2026-09-23,25.0,37.5,28.75,Bom,2317.0,153.9,174.5,101BSE1330,,False,3
+495,19107,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Bom,Ruim,Ruim,Bom,Regular,BR-101,170.0,C,170,171,1,Pavimentada,2026-09-23,27.5,31.25,28.625,Bom,2317.0,153.9,174.5,101BSE1330,,False,3
+496,19107,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Bom,Ruim,Regular,Bom,Regular,BR-101,155.0,C,155,156,1,Pavimentada,2026-09-23,27.5,26.25,27.125,Bom,2317.0,153.9,174.5,101BSE1330,,False,3
+497,19107,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Regular,Bom,Regular,Bom,Regular,BR-101,165.0,C,165,166,1,Pavimentada,2026-09-23,32.5,11.25,26.125,Bom,2317.0,153.9,174.5,101BSE1330,,False,3
+498,19107,SE,"""21 00377/2025""",2026,9,Regular,Regular,Bom,Ruim,Ruim,Bom,Ruim,BR-101,156.0,C,156,157,1,Pavimentada,2026-09-23,20.0,37.5,25.25,Bom,2317.0,153.9,174.5,101BSE1330,,False,3
+499,19107,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Regular,Ruim,Regular,Bom,Ruim,BR-101,161.0,C,161,162,1,Pavimentada,2026-09-23,20.0,32.5,23.75,Bom,2317.0,153.9,174.5,101BSE1330,,False,3
+500,19107,SE,"""21 00377/2025""",2026,9,Regular,Regular,Bom,Bom,Regular,Bom,Regular,BR-101,164.0,C,164,165,1,Pavimentada,2026-09-23,20.0,11.25,17.375,Bom,2317.0,153.9,174.5,101BSE1330,,False,3
+501,19107,SE,"""21 00377/2025""",2026,9,Regular,Regular,Bom,Bom,Regular,Bom,Regular,BR-101,168.0,C,168,169,1,Pavimentada,2026-09-23,20.0,11.25,17.375,Bom,2317.0,153.9,174.5,101BSE1330,,False,3
+502,19107,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Bom,Bom,Ruim,Bom,Regular,BR-101,166.0,C,166,167,1,Pavimentada,2026-09-23,15.0,16.25,15.375,Bom,2317.0,153.9,174.5,101BSE1330,,False,3
+503,19107,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Ruim,Regular,Bom,Ruim,BR-101,154.0,C,154,155,1,Pavimentada,2026-09-23,7.5,32.5,15.0,Bom,2317.0,153.9,174.5,101BSE1330,,False,3
+504,19107,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Bom,Regular,Bom,Ruim,BR-101,162.0,C,162,163,1,Pavimentada,2026-09-23,12.5,17.5,14.0,Bom,2317.0,153.9,174.5,101BSE1330,,False,3
+505,19107,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Regular,Bom,Ruim,BR-101,163.0,C,163,164,1,Pavimentada,2026-09-23,12.5,17.5,14.0,Bom,2317.0,153.9,174.5,101BSE1330,,False,3
+506,19107,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Bom,Bom,Bom,Regular,BR-101,173.0,C,173,174,1,Pavimentada,2026-09-23,7.5,6.25,7.125,Bom,2317.0,153.9,174.5,101BSE1330,,False,3
+507,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Regular,Bom,Regular,BR-101,169.0,C,169,170,1,Pavimentada,2026-09-23,0.0,11.25,3.375,Bom,2317.0,153.9,174.5,101BSE1330,,False,3
+508,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Regular,Bom,Bom,BR-101,174.0,C,174,175,1,Pavimentada,2026-09-23,0.0,5.0,1.5,Bom,2317.0,153.9,174.5,101BSE1330,,False,3
+509,19107,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Bom,Ruim,Ruim,Bom,Regular,BR-101,170.0,D,171,170,1,Pavimentada,2026-09-23,27.5,31.25,28.625,Bom,2261.0,153.9,174.5,101BSE1330,,False,3
+510,19107,SE,"""21 00377/2025""",2026,9,Ruim,Regular,Regular,Bom,Bom,Bom,Regular,BR-101,171.0,D,172,171,1,Pavimentada,2026-09-23,37.5,6.25,28.125,Bom,2261.0,153.9,174.5,101BSE1330,,False,3
+511,19107,SE,"""21 00377/2025""",2026,9,Ruim,Regular,Bom,Bom,Bom,Bom,Regular,BR-101,173.0,D,174,173,1,Pavimentada,2026-09-23,32.5,6.25,24.625,Bom,2261.0,153.9,174.5,101BSE1330,,False,3
+512,19107,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Bom,Bom,Regular,Bom,Ruim,BR-101,162.0,D,163,162,1,Pavimentada,2026-09-23,15.0,17.5,15.75,Bom,2261.0,153.9,174.5,101BSE1330,,False,3
+513,19107,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Ruim,Bom,Bom,Regular,BR-101,172.0,D,173,172,1,Pavimentada,2026-09-23,12.5,21.25,15.125,Bom,2261.0,153.9,174.5,101BSE1330,,False,3
+514,19107,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Ruim,Regular,Bom,Ruim,BR-101,161.0,D,162,161,1,Pavimentada,2026-09-23,7.5,32.5,15.0,Bom,2261.0,153.9,174.5,101BSE1330,,False,3
+515,19107,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Bom,Bom,Regular,Bom,Regular,BR-101,165.0,D,166,165,1,Pavimentada,2026-09-23,15.0,11.25,13.875,Bom,2261.0,153.9,174.5,101BSE1330,,False,3
+516,19107,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Bom,Bom,Regular,Bom,Regular,BR-101,168.0,D,169,168,1,Pavimentada,2026-09-23,15.0,11.25,13.875,Bom,2261.0,153.9,174.5,101BSE1330,,False,3
+517,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Regular,Bom,Ruim,BR-101,160.0,D,161,160,1,Pavimentada,2026-09-23,0.0,32.5,9.75,Bom,2261.0,153.9,174.5,101BSE1330,,False,3
+518,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Regular,Bom,Regular,BR-101,155.0,D,156,155,1,Pavimentada,2026-09-23,0.0,26.25,7.875,Bom,2261.0,153.9,174.5,101BSE1330,,False,3
+519,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Regular,Bom,Regular,BR-101,169.0,D,170,169,1,Pavimentada,2026-09-23,0.0,11.25,3.375,Bom,2261.0,153.9,174.5,101BSE1330,,False,3
+520,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Regular,Bom,Bom,BR-101,174.0,D,175,174,1,Pavimentada,2026-09-23,0.0,5.0,1.5,Bom,2261.0,153.9,174.5,101BSE1330,,False,3
+521,19107,SE,"""21 00377/2025""",2026,9,Regular,Bom,Regular,Ruim,Regular,Bom,Ruim,BR-101,204.0,C,204,205,1,Pavimentada,2026-09-23,17.5,32.5,22.0,Bom,2256.0,199.7,206.1,101BSE1390,21 00087/2026,True,3
+522,19107,SE,"""21 00377/2025""",2026,9,Regular,Bom,Regular,Ruim,Regular,Bom,Bom,BR-101,203.0,C,203,204,1,Pavimentada,2026-09-23,17.5,20.0,18.25,Bom,2256.0,199.7,206.1,101BSE1390,21 00087/2026,True,3
+523,19107,SE,"""21 00377/2025""",2026,9,Regular,Regular,Bom,Bom,Regular,Bom,Regular,BR-101,200.0,C,200,201,1,Pavimentada,2026-09-23,20.0,11.25,17.375,Bom,2256.0,199.7,206.1,101BSE1390,21 00087/2026,True,3
+524,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Ruim,Bom,Regular,BR-101,201.0,C,201,202,1,Pavimentada,2026-09-23,0.0,31.25,9.375,Bom,2256.0,199.7,206.1,101BSE1390,21 00087/2026,True,3
+525,19107,SE,"""21 00377/2025""",2026,9,Regular,Bom,Regular,Bom,Ruim,Regular,Ruim,BR-101,183.0,D,184,183,1,Pavimentada,2026-09-23,17.5,28.75,20.875,Bom,2199.0,174.5,183.2,101BSE1350,,False,3
+526,19107,SE,"""21 00377/2025""",2026,9,Regular,Regular,Bom,Bom,Regular,Bom,Regular,BR-101,181.0,D,182,181,1,Pavimentada,2026-09-23,20.0,11.25,17.375,Bom,2199.0,174.5,183.2,101BSE1350,,False,3
+527,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Ruim,Bom,Regular,BR-101,179.0,D,180,179,1,Pavimentada,2026-09-23,0.0,31.25,9.375,Bom,2199.0,174.5,183.2,101BSE1350,,False,3
+528,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Ruim,Bom,Bom,BR-101,178.0,D,179,178,1,Pavimentada,2026-09-23,0.0,25.0,7.5,Bom,2199.0,174.5,183.2,101BSE1350,,False,3
+529,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Regular,BR-101,175.0,D,176,175,1,Pavimentada,2026-09-23,0.0,16.25,4.875,Bom,2199.0,174.5,183.2,101BSE1350,,False,3
+530,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Regular,BR-101,176.0,D,177,176,1,Pavimentada,2026-09-23,0.0,16.25,4.875,Bom,2199.0,174.5,183.2,101BSE1350,,False,3
+531,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Regular,BR-101,180.0,D,181,180,1,Pavimentada,2026-09-23,0.0,16.25,4.875,Bom,2199.0,174.5,183.2,101BSE1350,,False,3
+532,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Bom,BR-101,177.0,D,178,177,1,Pavimentada,2026-09-23,0.0,10.0,3.0,Bom,2199.0,174.5,183.2,101BSE1350,,False,3
+533,19107,SE,"""21 00377/2025""",2026,9,Ruim,Bom,Regular,Ruim,Regular,Bom,Regular,BR-101,197.0,D,198,197,1,Pavimentada,2026-09-23,30.0,26.25,28.875,Bom,2106.0,183.2,199.7,101BSE1370,21 00087/2026,True,3
+534,19107,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Bom,Ruim,Ruim,Bom,Regular,BR-101,186.0,D,187,186,1,Pavimentada,2026-09-23,27.5,31.25,28.625,Bom,2106.0,183.2,199.7,101BSE1370,,False,3
+535,19107,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Regular,Bom,Regular,Bom,Regular,BR-101,194.0,D,195,194,1,Pavimentada,2026-09-23,32.5,11.25,26.125,Bom,2106.0,183.2,199.7,101BSE1370,21 00087/2026,True,3
+536,19107,SE,"""21 00377/2025""",2026,9,Regular,Regular,Bom,Ruim,Ruim,Bom,Regular,BR-101,191.0,D,192,191,1,Pavimentada,2026-09-23,20.0,31.25,23.375,Bom,2106.0,183.2,199.7,101BSE1370,21 00087/2026,True,3
+537,19107,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Ruim,Pessimo,Ruim,BR-101,198.0,D,199,198,1,Pavimentada,2026-09-23,12.5,47.5,23.0,Bom,2106.0,183.2,199.7,101BSE1370,21 00087/2026,True,3
+538,19107,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Bom,Ruim,Ruim,Bom,Ruim,BR-101,184.0,D,185,184,1,Pavimentada,2026-09-23,15.0,37.5,21.75,Bom,2106.0,183.2,199.7,101BSE1370,,False,3
+539,19107,SE,"""21 00377/2025""",2026,9,Regular,Bom,Regular,Bom,Bom,Bom,Regular,BR-101,185.0,D,186,185,1,Pavimentada,2026-09-23,17.5,6.25,14.125,Bom,2106.0,183.2,199.7,101BSE1370,,False,3
+540,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Ruim,Regular,Bom,Bom,BR-101,195.0,D,196,195,1,Pavimentada,2026-09-23,5.0,20.0,9.5,Bom,2106.0,183.2,199.7,101BSE1370,21 00087/2026,True,3
+541,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Ruim,Bom,Regular,BR-101,192.0,D,193,192,1,Pavimentada,2026-09-23,0.0,31.25,9.375,Bom,2106.0,183.2,199.7,101BSE1370,21 00087/2026,True,3
+542,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Regular,BR-101,199.0,D,200,199,1,Pavimentada,2026-09-23,0.0,6.25,1.875,Bom,2106.0,183.2,199.7,101BSE1370,21 00087/2026,True,3
+543,19107,SE,"""21 00377/2025""",2026,9,Ruim,Bom,Regular,Bom,Regular,Bom,Regular,BR-101,200.0,D,201,200,1,Pavimentada,2026-09-23,30.0,11.25,24.375,Bom,2063.0,199.7,206.1,101BSE1390,21 00087/2026,True,3
+544,19107,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Ruim,Regular,Bom,Regular,BR-101,202.0,D,203,202,1,Pavimentada,2026-09-23,12.5,26.25,16.625,Bom,2063.0,199.7,206.1,101BSE1390,21 00087/2026,True,3
+545,19107,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Ruim,Bom,Regular,BR-101,201.0,D,202,201,1,Pavimentada,2026-09-23,0.0,31.25,9.375,Bom,2063.0,199.7,206.1,101BSE1390,21 00087/2026,True,3
+546,19109,SE,"""21 00377/2025""",2026,9,Bom,Pessimo,Regular,Bom,Bom,Bom,Bom,BR-235,78.0,D,79,78,1,Pavimentada,2026-09-18,35.0,0.0,24.5,Bom,1688.0,63.7,83.5,235BSE0110,,False,3
+547,19109,SE,"""21 00377/2025""",2026,9,Bom,Pessimo,Bom,Bom,Ruim,Bom,Bom,BR-235,79.0,D,80,79,1,Pavimentada,2026-09-18,30.0,10.0,24.0,Bom,1688.0,63.7,83.5,235BSE0110,,False,3
+548,19109,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Regular,Bom,Bom,Bom,Bom,BR-235,77.0,D,78,77,1,Pavimentada,2026-09-18,32.5,0.0,22.75,Bom,1688.0,63.7,83.5,235BSE0110,,False,3
+549,19109,SE,"""21 00377/2025""",2026,9,Regular,Bom,Regular,Ruim,Ruim,Bom,Bom,BR-235,80.0,D,81,80,1,Pavimentada,2026-09-18,17.5,25.0,19.75,Bom,1688.0,63.7,83.5,235BSE0110,,False,3
+550,19109,SE,"""21 00377/2025""",2026,9,Regular,Regular,Regular,Bom,Bom,Bom,Bom,BR-235,76.0,D,77,76,1,Pavimentada,2026-09-18,25.0,0.0,17.5,Bom,1688.0,63.7,83.5,235BSE0110,,False,3
+551,19109,SE,"""21 00377/2025""",2026,9,Regular,Regular,Bom,Bom,Bom,Bom,Regular,BR-235,67.0,D,68,67,1,Pavimentada,2026-09-18,20.0,6.25,15.875,Bom,1688.0,63.7,83.5,235BSE0110,,False,3
+552,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Bom,Bom,Bom,Regular,BR-235,75.0,D,76,75,1,Pavimentada,2026-09-18,12.5,6.25,10.625,Bom,1688.0,63.7,83.5,235BSE0110,,False,3
+553,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Ruim,Bom,Regular,BR-235,69.0,D,70,69,1,Pavimentada,2026-09-18,0.0,31.25,9.375,Bom,1688.0,63.7,83.5,235BSE0110,,False,3
+554,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Ruim,Bom,Bom,BR-235,73.0,D,74,73,1,Pavimentada,2026-09-18,0.0,25.0,7.5,Bom,1688.0,63.7,83.5,235BSE0110,,False,3
+555,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Ruim,BR-235,71.0,D,72,71,1,Pavimentada,2026-09-18,0.0,22.5,6.75,Bom,1688.0,63.7,83.5,235BSE0110,,False,3
+556,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Bom,Bom,Regular,BR-235,65.0,D,66,65,1,Pavimentada,2026-09-18,0.0,21.25,6.375,Bom,1688.0,63.7,83.5,235BSE0110,,False,3
+557,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Bom,Bom,Bom,Bom,BR-235,70.0,D,71,70,1,Pavimentada,2026-09-18,7.5,0.0,5.25,Bom,1688.0,63.7,83.5,235BSE0110,,False,3
+558,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Bom,Bom,Bom,BR-235,66.0,D,67,66,1,Pavimentada,2026-09-18,0.0,15.0,4.5,Bom,1688.0,63.7,83.5,235BSE0110,,False,3
+559,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Bom,Bom,Bom,BR-235,68.0,D,69,68,1,Pavimentada,2026-09-18,0.0,15.0,4.5,Bom,1688.0,63.7,83.5,235BSE0110,,False,3
+560,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Ruim,BR-235,72.0,D,73,72,1,Pavimentada,2026-09-18,0.0,12.5,3.75,Bom,1688.0,63.7,83.5,235BSE0110,,False,3
+561,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Bom,BR-235,83.0,D,84,83,1,Pavimentada,2026-09-18,0.0,10.0,3.0,Bom,1688.0,63.7,83.5,235BSE0110,,False,3
+562,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Bom,BR-235,64.0,D,65,64,1,Pavimentada,2026-09-18,0.0,0.0,0.0,Bom,1688.0,63.7,83.5,235BSE0110,,False,3
+563,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Bom,BR-235,81.0,D,82,81,1,Pavimentada,2026-09-18,0.0,0.0,0.0,Bom,1688.0,63.7,83.5,235BSE0110,,False,3
+564,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Bom,BR-235,82.0,D,83,82,1,Pavimentada,2026-09-18,0.0,0.0,0.0,Bom,1688.0,63.7,83.5,235BSE0110,,False,3
+565,19109,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Bom,Bom,Bom,Bom,Bom,BR-235,77.0,C,77,78,1,Pavimentada,2026-09-18,42.5,0.0,29.75,Bom,1658.0,63.7,83.5,235BSE0110,,False,3
+566,19109,SE,"""21 00377/2025""",2026,9,Regular,Pessimo,Bom,Bom,Bom,Bom,Bom,BR-235,79.0,C,79,80,1,Pavimentada,2026-09-18,42.5,0.0,29.75,Bom,1658.0,63.7,83.5,235BSE0110,,False,3
+567,19109,SE,"""21 00377/2025""",2026,9,Bom,Pessimo,Bom,Ruim,Regular,Bom,Regular,BR-235,74.0,C,74,75,1,Pavimentada,2026-09-18,30.0,26.25,28.875,Bom,1658.0,63.7,83.5,235BSE0110,,False,3
+568,19109,SE,"""21 00377/2025""",2026,9,Bom,Pessimo,Bom,Bom,Bom,Bom,Bom,BR-235,78.0,C,78,79,1,Pavimentada,2026-09-18,30.0,0.0,21.0,Bom,1658.0,63.7,83.5,235BSE0110,,False,3
+569,19109,SE,"""21 00377/2025""",2026,9,Regular,Regular,Bom,Ruim,Bom,Bom,Bom,BR-235,68.0,C,68,69,1,Pavimentada,2026-09-18,20.0,15.0,18.5,Bom,1658.0,63.7,83.5,235BSE0110,,False,3
+570,19109,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Ruim,Regular,Bom,Regular,BR-235,65.0,C,65,66,1,Pavimentada,2026-09-18,12.5,26.25,16.625,Bom,1658.0,63.7,83.5,235BSE0110,,False,3
+571,19109,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Ruim,Bom,Ruim,BR-235,71.0,C,71,72,1,Pavimentada,2026-09-18,12.5,22.5,15.5,Bom,1658.0,63.7,83.5,235BSE0110,,False,3
+572,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Ruim,Ruim,Bom,Regular,BR-235,69.0,C,69,70,1,Pavimentada,2026-09-18,7.5,31.25,14.625,Bom,1658.0,63.7,83.5,235BSE0110,,False,3
+573,19109,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Bom,Bom,Ruim,Bom,Bom,BR-235,76.0,C,76,77,1,Pavimentada,2026-09-18,15.0,10.0,13.5,Bom,1658.0,63.7,83.5,235BSE0110,,False,3
+574,19109,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Ruim,Bom,Bom,BR-235,83.0,C,83,84,1,Pavimentada,2026-09-18,12.5,10.0,11.75,Bom,1658.0,63.7,83.5,235BSE0110,,False,3
+575,19109,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Bom,Bom,Regular,BR-235,75.0,C,75,76,1,Pavimentada,2026-09-18,12.5,6.25,10.625,Bom,1658.0,63.7,83.5,235BSE0110,,False,3
+576,19109,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Bom,Bom,Bom,BR-235,64.0,C,64,65,1,Pavimentada,2026-09-18,12.5,0.0,8.75,Bom,1658.0,63.7,83.5,235BSE0110,,False,3
+577,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Ruim,Bom,Bom,BR-235,73.0,C,73,74,1,Pavimentada,2026-09-18,0.0,25.0,7.5,Bom,1658.0,63.7,83.5,235BSE0110,,False,3
+578,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Ruim,Bom,Bom,BR-235,80.0,C,80,81,1,Pavimentada,2026-09-18,0.0,25.0,7.5,Bom,1658.0,63.7,83.5,235BSE0110,,False,3
+579,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Bom,Bom,Bom,BR-235,66.0,C,66,67,1,Pavimentada,2026-09-18,0.0,15.0,4.5,Bom,1658.0,63.7,83.5,235BSE0110,,False,3
+580,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Ruim,BR-235,72.0,C,72,73,1,Pavimentada,2026-09-18,0.0,12.5,3.75,Bom,1658.0,63.7,83.5,235BSE0110,,False,3
+581,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Bom,BR-235,82.0,C,82,83,1,Pavimentada,2026-09-18,0.0,10.0,3.0,Bom,1658.0,63.7,83.5,235BSE0110,,False,3
+582,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Regular,BR-235,67.0,C,67,68,1,Pavimentada,2026-09-18,0.0,6.25,1.875,Bom,1658.0,63.7,83.5,235BSE0110,,False,3
+583,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Bom,BR-235,70.0,C,70,71,1,Pavimentada,2026-09-18,0.0,0.0,0.0,Bom,1658.0,63.7,83.5,235BSE0110,,False,3
+584,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Bom,BR-235,81.0,C,81,82,1,Pavimentada,2026-09-18,0.0,0.0,0.0,Bom,1658.0,63.7,83.5,235BSE0110,,False,3
+585,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Ruim,Regular,Bom,Ruim,BR-235,85.0,D,86,85,1,Pavimentada,2026-09-18,12.5,32.5,18.5,Bom,1321.0,83.5,85.6,235BSE0130,,False,3
+586,19109,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Bom,Bom,Bom,BR-235,84.0,D,85,84,1,Pavimentada,2026-09-18,12.5,0.0,8.75,Bom,1321.0,83.5,85.6,235BSE0130,,False,3
+587,19109,SE,"""21 00377/2025""",2026,9,Ruim,Ruim,Bom,Bom,Bom,Bom,Bom,BR-235,104.0,C,104,105,1,Pavimentada,2026-09-18,40.0,0.0,28.0,Bom,1269.0,85.6,108.7,235BSE0150,,False,3
+588,19109,SE,"""21 00377/2025""",2026,9,Regular,Ruim,Regular,Bom,Ruim,Bom,Bom,BR-235,97.0,C,97,98,1,Pavimentada,2026-09-18,32.5,10.0,25.75,Bom,1269.0,85.6,108.7,235BSE0150,,False,3
+589,19109,SE,"""21 00377/2025""",2026,9,Ruim,Bom,Bom,Ruim,Ruim,Bom,Bom,BR-235,100.0,C,100,101,1,Pavimentada,2026-09-18,25.0,25.0,25.0,Bom,1269.0,85.6,108.7,235BSE0150,,False,3
+590,19109,SE,"""21 00377/2025""",2026,9,Ruim,Regular,Bom,Bom,Bom,Bom,Bom,BR-235,87.0,C,87,88,1,Pavimentada,2026-09-18,32.5,0.0,22.75,Bom,1269.0,85.6,108.7,235BSE0150,,False,3
+591,19109,SE,"""21 00377/2025""",2026,9,Ruim,Bom,Bom,Ruim,Bom,Bom,Bom,BR-235,89.0,C,89,90,1,Pavimentada,2026-09-18,25.0,15.0,22.0,Bom,1269.0,85.6,108.7,235BSE0150,,False,3
+592,19109,SE,"""21 00377/2025""",2026,9,Regular,Bom,Regular,Bom,Ruim,Bom,Ruim,BR-235,105.0,C,105,106,1,Pavimentada,2026-09-18,17.5,22.5,19.0,Bom,1269.0,85.6,108.7,235BSE0150,,False,3
+593,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Ruim,Ruim,Bom,Regular,BR-235,96.0,C,96,97,1,Pavimentada,2026-09-18,7.5,31.25,14.625,Bom,1269.0,85.6,108.7,235BSE0150,,False,3
+594,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Ruim,Regular,Ruim,BR-235,107.0,C,107,108,1,Pavimentada,2026-09-18,0.0,43.75,13.125,Bom,1269.0,85.6,108.7,235BSE0150,,False,3
+595,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Bom,Ruim,Ruim,Bom,Bom,BR-235,101.0,C,101,102,1,Pavimentada,2026-09-18,7.5,25.0,12.75,Bom,1269.0,85.6,108.7,235BSE0150,,False,3
+596,19109,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Bom,Bom,Ruim,BR-235,108.0,C,108,109,1,Pavimentada,2026-09-18,12.5,12.5,12.5,Bom,1269.0,85.6,108.7,235BSE0150,,False,3
+597,19109,SE,"""21 00377/2025""",2026,9,Bom,Ruim,Bom,Bom,Bom,Bom,Bom,BR-235,88.0,C,88,89,1,Pavimentada,2026-09-18,15.0,0.0,10.5,Bom,1269.0,85.6,108.7,235BSE0150,,False,3
+598,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Ruim,Bom,Ruim,BR-235,106.0,C,106,107,1,Pavimentada,2026-09-18,5.0,22.5,10.25,Bom,1269.0,85.6,108.7,235BSE0150,,False,3
+599,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Ruim,Bom,Bom,BR-235,90.0,C,90,91,1,Pavimentada,2026-09-18,0.0,25.0,7.5,Bom,1269.0,85.6,108.7,235BSE0150,,False,3
+600,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Ruim,Bom,Bom,BR-235,95.0,C,95,96,1,Pavimentada,2026-09-18,0.0,25.0,7.5,Bom,1269.0,85.6,108.7,235BSE0150,,False,3
+601,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Bom,Bom,Bom,BR-235,103.0,C,103,104,1,Pavimentada,2026-09-18,5.0,0.0,3.5,Bom,1269.0,85.6,108.7,235BSE0150,,False,3
+602,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Bom,BR-235,91.0,C,91,92,1,Pavimentada,2026-09-18,0.0,10.0,3.0,Bom,1269.0,85.6,108.7,235BSE0150,,False,3
+603,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Bom,BR-235,92.0,C,92,93,1,Pavimentada,2026-09-18,0.0,10.0,3.0,Bom,1269.0,85.6,108.7,235BSE0150,,False,3
+604,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Bom,BR-235,93.0,C,93,94,1,Pavimentada,2026-09-18,0.0,10.0,3.0,Bom,1269.0,85.6,108.7,235BSE0150,,False,3
+605,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Regular,BR-235,102.0,C,102,103,1,Pavimentada,2026-09-18,0.0,6.25,1.875,Bom,1269.0,85.6,108.7,235BSE0150,,False,3
+606,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Bom,BR-235,86.0,C,86,87,1,Pavimentada,2026-09-18,0.0,0.0,0.0,Bom,1269.0,85.6,108.7,235BSE0150,,False,3
+607,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Bom,BR-235,94.0,C,94,95,1,Pavimentada,2026-09-18,0.0,0.0,0.0,Bom,1269.0,85.6,108.7,235BSE0150,,False,3
+608,19109,SE,"""21 00377/2025""",2026,9,Ruim,Regular,Regular,Bom,Bom,Bom,Bom,BR-235,94.0,D,95,94,1,Pavimentada,2026-09-18,37.5,0.0,26.25,Bom,1222.0,85.6,108.7,235BSE0150,,False,3
+609,19109,SE,"""21 00377/2025""",2026,9,Bom,Pessimo,Bom,Bom,Ruim,Regular,Bom,BR-235,97.0,D,98,97,1,Pavimentada,2026-09-18,30.0,16.25,25.875,Bom,1222.0,85.6,108.7,235BSE0150,,False,3
+610,19109,SE,"""21 00377/2025""",2026,9,Regular,Regular,Regular,Bom,Ruim,Bom,Bom,BR-235,103.0,D,104,103,1,Pavimentada,2026-09-18,25.0,10.0,20.5,Bom,1222.0,85.6,108.7,235BSE0150,,False,3
+611,19109,SE,"""21 00377/2025""",2026,9,Regular,Regular,Bom,Ruim,Bom,Bom,Regular,BR-235,99.0,D,100,99,1,Pavimentada,2026-09-18,20.0,21.25,20.375,Bom,1222.0,85.6,108.7,235BSE0150,,False,3
+612,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Ruim,Ruim,Bom,Bom,BR-235,95.0,D,96,95,1,Pavimentada,2026-09-18,12.5,25.0,16.25,Bom,1222.0,85.6,108.7,235BSE0150,,False,3
+613,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Ruim,Ruim,Bom,Bom,BR-235,101.0,D,102,101,1,Pavimentada,2026-09-18,12.5,25.0,16.25,Bom,1222.0,85.6,108.7,235BSE0150,,False,3
+614,19109,SE,"""21 00377/2025""",2026,9,Regular,Bom,Regular,Bom,Bom,Bom,Regular,BR-235,102.0,D,103,102,1,Pavimentada,2026-09-18,17.5,6.25,14.125,Bom,1222.0,85.6,108.7,235BSE0150,,False,3
+615,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Ruim,Regular,Ruim,BR-235,107.0,D,108,107,1,Pavimentada,2026-09-18,0.0,43.75,13.125,Bom,1222.0,85.6,108.7,235BSE0150,,False,3
+616,19109,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Bom,Bom,Ruim,BR-235,108.0,D,109,108,1,Pavimentada,2026-09-18,12.5,12.5,12.5,Bom,1222.0,85.6,108.7,235BSE0150,,False,3
+617,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Ruim,Ruim,Bom,Bom,BR-235,90.0,D,91,90,1,Pavimentada,2026-09-18,5.0,25.0,11.0,Bom,1222.0,85.6,108.7,235BSE0150,,False,3
+618,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Ruim,Bom,Ruim,BR-235,105.0,D,106,105,1,Pavimentada,2026-09-18,5.0,22.5,10.25,Bom,1222.0,85.6,108.7,235BSE0150,,False,3
+619,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Ruim,Bom,Regular,BR-235,96.0,D,97,96,1,Pavimentada,2026-09-18,0.0,31.25,9.375,Bom,1222.0,85.6,108.7,235BSE0150,,False,3
+620,19109,SE,"""21 00377/2025""",2026,9,Bom,Regular,Regular,Bom,Bom,Bom,Bom,BR-235,104.0,D,105,104,1,Pavimentada,2026-09-18,12.5,0.0,8.75,Bom,1222.0,85.6,108.7,235BSE0150,,False,3
+621,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Ruim,BR-235,106.0,D,107,106,1,Pavimentada,2026-09-18,0.0,22.5,6.75,Bom,1222.0,85.6,108.7,235BSE0150,,False,3
+622,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Ruim,Bom,Bom,BR-235,92.0,D,93,92,1,Pavimentada,2026-09-18,5.0,10.0,6.5,Bom,1222.0,85.6,108.7,235BSE0150,,False,3
+623,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Bom,Bom,Bom,BR-235,89.0,D,90,89,1,Pavimentada,2026-09-18,0.0,15.0,4.5,Bom,1222.0,85.6,108.7,235BSE0150,,False,3
+624,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Bom,BR-235,91.0,D,92,91,1,Pavimentada,2026-09-18,0.0,10.0,3.0,Bom,1222.0,85.6,108.7,235BSE0150,,False,3
+625,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Bom,BR-235,93.0,D,94,93,1,Pavimentada,2026-09-18,0.0,10.0,3.0,Bom,1222.0,85.6,108.7,235BSE0150,,False,3
+626,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Ruim,Bom,Bom,BR-235,98.0,D,99,98,1,Pavimentada,2026-09-18,0.0,10.0,3.0,Bom,1222.0,85.6,108.7,235BSE0150,,False,3
+627,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Bom,BR-235,86.0,D,87,86,1,Pavimentada,2026-09-18,0.0,0.0,0.0,Bom,1222.0,85.6,108.7,235BSE0150,,False,3
+628,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Bom,BR-235,87.0,D,88,87,1,Pavimentada,2026-09-18,0.0,0.0,0.0,Bom,1222.0,85.6,108.7,235BSE0150,,False,3
+629,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Ruim,Regular,Bom,Ruim,BR-235,85.0,C,85,86,1,Pavimentada,2026-09-18,0.0,32.5,9.75,Bom,887.0,83.5,85.6,235BSE0130,,False,3
+630,19109,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Bom,Bom,Bom,BR-235,84.0,C,84,85,1,Pavimentada,2026-09-18,12.5,0.0,8.75,Bom,887.0,83.5,85.6,235BSE0130,,False,3
+631,19109,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Bom,Bom,Bom,BR-235,113.0,C,113,114,1,Pavimentada,2026-09-18,12.5,0.0,8.75,Bom,782.0,108.7,114.8,235BSE0170,,False,3
+632,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Regular,Bom,Bom,Bom,Regular,BR-235,114.0,C,114,115,1,Pavimentada,2026-09-18,5.0,6.25,5.375,Bom,782.0,108.7,114.8,235BSE0170,,False,3
+633,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Regular,Bom,Ruim,BR-235,109.0,C,109,110,1,Pavimentada,2026-09-18,0.0,17.5,5.25,Bom,782.0,108.7,114.8,235BSE0170,,False,3
+634,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Regular,BR-235,110.0,C,110,111,1,Pavimentada,2026-09-18,0.0,6.25,1.875,Bom,782.0,108.7,114.8,235BSE0170,,False,3
+635,19109,SE,"""21 00377/2025""",2026,9,Regular,Bom,Bom,Bom,Bom,Bom,Regular,BR-235,114.0,D,115,114,1,Pavimentada,2026-09-18,12.5,6.25,10.625,Bom,749.0,108.7,114.8,235BSE0170,,False,3
+636,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Regular,Bom,Ruim,BR-235,109.0,D,110,109,1,Pavimentada,2026-09-18,0.0,17.5,5.25,Bom,749.0,108.7,114.8,235BSE0170,,False,3
+637,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Regular,Bom,Ruim,BR-235,112.0,D,113,112,1,Pavimentada,2026-09-18,0.0,17.5,5.25,Bom,749.0,108.7,114.8,235BSE0170,,False,3
+638,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Regular,BR-235,110.0,D,111,110,1,Pavimentada,2026-09-18,0.0,6.25,1.875,Bom,749.0,108.7,114.8,235BSE0170,,False,3
+639,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Bom,BR-235,111.0,D,112,111,1,Pavimentada,2026-09-18,0.0,0.0,0.0,Bom,749.0,108.7,114.8,235BSE0170,,False,3
+640,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Bom,BR-235,113.0,D,114,113,1,Pavimentada,2026-09-18,0.0,0.0,0.0,Bom,749.0,108.7,114.8,235BSE0170,,False,3
+641,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Regular,BR-235,8.0,C,8,9,1,Pavimentada,2026-09-18,0.0,6.25,1.875,Bom,,,,,,False,3
+642,19109,SE,"""21 00377/2025""",2026,9,Bom,Bom,Bom,Bom,Bom,Bom,Regular,BR-235,8.0,D,9,8,1,Pavimentada,2026-09-18,0.0,6.25,1.875,Bom,,,,,,False,3

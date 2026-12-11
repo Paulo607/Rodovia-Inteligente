@@ -1,0 +1,10 @@
+dimensao,grupo,metrica,n,valor,ic95_inf,ic95_sup
+origem da imagem,WhatsApp,recall,15,0.4667,0.2481,0.6988
+origem da imagem,gerada por IA (Gemini),recall,26,0.4231,0.2554,0.6105
+classe do rótulo,dArea,recall,4,0.5,0.15,0.85
+classe do rótulo,pothole,recall,37,0.4324,0.2867,0.5909
+tamanho do defeito (terços),pequena,recall,14,0.3571,0.1634,0.6124
+tamanho do defeito (terços),média,recall,13,0.3846,0.1771,0.6448
+tamanho do defeito (terços),grande,recall,14,0.5714,0.3259,0.7862
+origem da imagem,WhatsApp,falsos positivos por imagem,6,0.333,,
+origem da imagem,gerada por IA (Gemini),falsos positivos por imagem,4,0.5,,
